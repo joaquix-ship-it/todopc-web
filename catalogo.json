@@ -1,5 +1,5 @@
 {
- "fecha": "2026-11-27",
+ "fecha": "2026-11-28",
  "productos": [
   {
    "rubro": "celulares",
@@ -34,7 +34,7 @@
    "sub": "iPhone",
    "nombre": "iPhone 15",
    "det": "128 GB · Nuevo sellado",
-   "precio": 1339000,
+   "precio": 1349000,
    "tag": null,
    "foto": "fotos/cel-iphone-15-128-gb.jpg",
    "id": "iphone-15-128-gb",
@@ -62,7 +62,7 @@
    "sub": "iPhone",
    "nombre": "iPhone 16",
    "det": "128 GB · Nuevo sellado",
-   "precio": 1539000,
+   "precio": 1549000,
    "tag": null,
    "foto": "fotos/cel-iphone-16-128-gb.jpg",
    "id": "iphone-16-128-gb",
@@ -90,7 +90,7 @@
    "sub": "iPhone",
    "nombre": "iPhone 17",
    "det": "256 GB · Nuevo sellado",
-   "precio": 1789000,
+   "precio": 1799000,
    "tag": null,
    "foto": "fotos/cel-iphone-17-256-gb.jpg",
    "id": "iphone-17-256-gb",
@@ -118,7 +118,7 @@
    "sub": "iPhone",
    "nombre": "iPhone 17 Pro",
    "det": "256 GB · Nuevo sellado",
-   "precio": 2249000,
+   "precio": 2259000,
    "tag": null,
    "foto": "fotos/cel-iphone-17-pro-256-gb.jpg",
    "id": "iphone-17-pro-256-gb",
@@ -150,7 +150,7 @@
    "sub": "iPhone",
    "nombre": "iPhone 18 Pro",
    "det": "256 GB · Nuevo sellado",
-   "precio": 2389000,
+   "precio": 2399000,
    "tag": null,
    "foto": "fotos/cel-iphone-18-pro-256-gb.jpg",
    "id": "iphone-18-pro-256-gb",
@@ -182,7 +182,7 @@
    "sub": "iPhone",
    "nombre": "iPhone 18 Pro Max",
    "det": "256 GB · Nuevo sellado",
-   "precio": 2789000,
+   "precio": 2799000,
    "tag": null,
    "foto": "fotos/cel-iphone-18-pro-max-256-gb.jpg",
    "id": "iphone-18-pro-max-256-gb",
@@ -214,7 +214,7 @@
    "sub": "Samsung",
    "nombre": "Galaxy A07",
    "det": "64 GB",
-   "precio": 279000,
+   "precio": 289000,
    "tag": null,
    "foto": "fotos/cel-galaxy-a07-64-gb.jpg",
    "id": "galaxy-a07-64-gb",
@@ -274,7 +274,7 @@
    "sub": "Samsung",
    "nombre": "Galaxy A17",
    "det": "128 GB · 6 GB RAM",
-   "precio": 369000,
+   "precio": 379000,
    "tag": null,
    "foto": "fotos/cel-galaxy-a17-128-gb.jpg",
    "id": "galaxy-a17-128-gb",
@@ -306,7 +306,7 @@
    "sub": "Samsung",
    "nombre": "Galaxy A37",
    "det": "256 GB",
-   "precio": 719000,
+   "precio": 779000,
    "tag": null,
    "foto": "fotos/cel-galaxy-a37-256-gb.jpg",
    "id": "galaxy-a37-256-gb",
@@ -338,7 +338,7 @@
    "sub": "Samsung",
    "nombre": "Galaxy A57",
    "det": "256 GB",
-   "precio": 819000,
+   "precio": 889000,
    "tag": null,
    "foto": "fotos/cel-galaxy-a57-256-gb.jpg",
    "id": "galaxy-a57-256-gb",
@@ -369,13 +369,13 @@
    "rubro": "celulares",
    "sub": "Samsung",
    "nombre": "Galaxy S26 Ultra",
-   "det": "512 GB · 12 GB RAM",
-   "precio": 2050000,
+   "det": "256 GB · 12 GB RAM",
+   "precio": 1950000,
    "tag": "llego",
-   "foto": "fotos/cel-galaxy-s26-ultra-512-gb.jpg",
-   "id": "galaxy-s26-ultra-512-gb",
+   "foto": "fotos/cel-galaxy-s26-ultra-256-gb.jpg",
+   "id": "galaxy-s26-ultra-256-gb",
    "nuevo": true,
-   "alta": "2026-11-21"
+   "alta": "2026-11-28"
   },
   {
    "rubro": "celulares",
@@ -507,10 +507,22 @@
   },
   {
    "rubro": "celulares",
+   "sub": "Motorola",
+   "nombre": "Moto G86",
+   "det": "256 GB",
+   "precio": 599000,
+   "tag": "llego",
+   "foto": "fotos/cel-moto-g86-256-gb.jpg",
+   "id": "moto-g86-256-gb",
+   "nuevo": true,
+   "alta": "2026-11-28"
+  },
+  {
+   "rubro": "celulares",
    "sub": "Xiaomi",
    "nombre": "Redmi A5 / POCO C71",
    "det": "64 GB · 3 GB RAM · a elección",
-   "precio": 249000,
+   "precio": 259000,
    "tag": null,
    "foto": "fotos/cel-redmi-a5-poco-c71-64-gb.jpg",
    "id": "redmi-a5-poco-c71-64-gb",
@@ -528,6 +540,18 @@
     "bateria": "5.200",
     "bat_nota": "mAh"
    }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Xiaomi",
+   "nombre": "Redmi A7 Pro",
+   "det": "64 GB",
+   "precio": 269000,
+   "tag": "llego",
+   "foto": "fotos/cel-redmi-a7-pro-64-gb.jpg",
+   "id": "redmi-a7-pro-64-gb",
+   "nuevo": true,
+   "alta": "2026-11-28"
   },
   {
    "rubro": "celulares",
@@ -552,6 +576,18 @@
     "bateria": "5.200",
     "bat_nota": "mAh"
    }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Xiaomi",
+   "nombre": "Redmi A7 Pro",
+   "det": "128 GB",
+   "precio": 299000,
+   "tag": "llego",
+   "foto": "fotos/cel-redmi-a7-pro-128-gb.jpg",
+   "id": "redmi-a7-pro-128-gb",
+   "nuevo": true,
+   "alta": "2026-11-28"
   },
   {
    "rubro": "celulares",
@@ -582,7 +618,7 @@
    "sub": "Xiaomi",
    "nombre": "Redmi Note 17",
    "det": "256 GB",
-   "precio": 519000,
+   "precio": 529000,
    "tag": "llego",
    "foto": "fotos/cel-redmi-note-17-256-gb.jpg",
    "id": "redmi-note-17-256-gb",
@@ -591,10 +627,22 @@
   },
   {
    "rubro": "celulares",
+   "sub": "Xiaomi",
+   "nombre": "Redmi Note 17 Pro",
+   "det": "256 GB · 8 GB RAM",
+   "precio": 719000,
+   "tag": "llego",
+   "foto": "fotos/cel-redmi-note-17-pro-256-gb.jpg",
+   "id": "redmi-note-17-pro-256-gb",
+   "nuevo": true,
+   "alta": "2026-11-28"
+  },
+  {
+   "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 15",
-   "det": "128 GB · Black · batería 86 %",
-   "precio": 899000,
+   "det": "128 GB · Negro · batería 85 %",
+   "precio": 929000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-15-128-gb-usado.jpg",
    "id": "iphone-15-128-gb-usado",
@@ -621,12 +669,12 @@
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 15",
-   "det": "128 GB · Black · batería 85 %",
-   "precio": 899000,
+   "det": "128 GB · Rosa · batería 87 %",
+   "precio": 949000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-15-128-gb-usado-2.jpg",
    "id": "iphone-15-128-gb-usado-2",
-   "nuevo": false,
+   "nuevo": true,
    "alta": "2026-11-21",
    "specs": {
     "pantalla": "6,1\"",
@@ -642,6 +690,66 @@
     ],
     "frontal": "12 MP",
     "bateria": "Hasta 20 h",
+    "bat_nota": "de video"
+   }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 15",
+   "det": "128 GB · Negro · batería 86 %",
+   "precio": 949000,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-15-128-gb-usado-3.jpg",
+   "id": "iphone-15-128-gb-usado-3",
+   "nuevo": false,
+   "alta": "2026-11-28",
+   "specs": {
+    "pantalla": "6,1\"",
+    "traseras": [
+     [
+      "48 MP",
+      "principal"
+     ],
+     [
+      "12 MP",
+      "ultra gran angular"
+     ]
+    ],
+    "frontal": "12 MP",
+    "bateria": "Hasta 20 h",
+    "bat_nota": "de video"
+   }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 15 Pro",
+   "det": "128 GB · Titanio Azul · batería 86 %",
+   "precio": 1129000,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-15-pro-128-gb-usado.jpg",
+   "id": "iphone-15-pro-128-gb-usado",
+   "nuevo": true,
+   "alta": "2026-11-28",
+   "specs": {
+    "pantalla": "6,1\"",
+    "traseras": [
+     [
+      "48 MP",
+      "principal"
+     ],
+     [
+      "12 MP",
+      "ultra gran angular"
+     ],
+     [
+      "12 MP",
+      "teleobjetivo 3x"
+     ]
+    ],
+    "frontal": "12 MP",
+    "bateria": "Hasta 23 h",
     "bat_nota": "de video"
    }
   },
@@ -761,12 +869,12 @@
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 16 Pro",
-   "det": "128 GB · Titanio Del Desierto · batería 89 %",
-   "precio": 1399000,
+   "det": "128 GB · Titanio Negro · batería 90 %",
+   "precio": 1389000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-16-pro-128-gb-usado.jpg",
    "id": "iphone-16-pro-128-gb-usado",
-   "nuevo": false,
+   "nuevo": true,
    "alta": "2026-11-01",
    "specs": {
     "pantalla": "6,3\"",
@@ -792,8 +900,72 @@
   {
    "rubro": "celulares",
    "sub": "Usados",
+   "nombre": "iPhone 16 Pro",
+   "det": "128 GB · Titanio Del Desierto · batería 89 %",
+   "precio": 1389000,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-16-pro-128-gb-usado-2.jpg",
+   "id": "iphone-16-pro-128-gb-usado-2",
+   "nuevo": false,
+   "alta": "2026-11-28",
+   "specs": {
+    "pantalla": "6,3\"",
+    "traseras": [
+     [
+      "48 MP",
+      "principal"
+     ],
+     [
+      "48 MP",
+      "ultra gran angular"
+     ],
+     [
+      "12 MP",
+      "teleobjetivo 5x"
+     ]
+    ],
+    "frontal": "12 MP",
+    "bateria": "Hasta 27 h",
+    "bat_nota": "de video"
+   }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 16 Pro",
+   "det": "128 GB · Titanio Blanco · batería 92 %",
+   "precio": 1399000,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-16-pro-128-gb-usado-3.jpg",
+   "id": "iphone-16-pro-128-gb-usado-3",
+   "nuevo": true,
+   "alta": "2026-11-28",
+   "specs": {
+    "pantalla": "6,3\"",
+    "traseras": [
+     [
+      "48 MP",
+      "principal"
+     ],
+     [
+      "48 MP",
+      "ultra gran angular"
+     ],
+     [
+      "12 MP",
+      "teleobjetivo 5x"
+     ]
+    ],
+    "frontal": "12 MP",
+    "bateria": "Hasta 27 h",
+    "bat_nota": "de video"
+   }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
    "nombre": "iPhone 17",
-   "det": "256 GB · Verde · batería 99 %",
+   "det": "256 GB · Salvia · batería 99 %",
    "precio": 1569000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-17-256-gb-usado.jpg",
@@ -822,7 +994,7 @@
    "sub": "Usados",
    "nombre": "iPhone 16 Pro Max",
    "det": "256 GB · Titanio Natural · batería 90 %",
-   "precio": 1589000,
+   "precio": 1609000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-16-pro-max-256-gb-usado.jpg",
    "id": "iphone-16-pro-max-256-gb-usado",
@@ -832,14 +1004,78 @@
   {
    "rubro": "celulares",
    "sub": "Usados",
+   "nombre": "iPhone 17 Pro",
+   "det": "256 GB · Plata · batería 92 %",
+   "precio": 1899000,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-17-pro-256-gb-usado.jpg",
+   "id": "iphone-17-pro-256-gb-usado",
+   "nuevo": true,
+   "alta": "2026-11-28",
+   "specs": {
+    "pantalla": "6,3\"",
+    "traseras": [
+     [
+      "48 MP",
+      "principal"
+     ],
+     [
+      "48 MP",
+      "ultra gran angular"
+     ],
+     [
+      "48 MP",
+      "teleobjetivo 4x"
+     ]
+    ],
+    "frontal": "18 MP",
+    "bateria": "Hasta 31 h",
+    "bat_nota": "de video"
+   }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
    "nombre": "iPhone 17 Pro Max",
-   "det": "256 GB · Plata · batería 100 % · 2 meses de uso 56 ciclos",
-   "precio": 2299000,
+   "det": "256 GB · Naranja Cósmico · batería 99 %",
+   "precio": 2199000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-17-pro-max-256-gb-usado.jpg",
    "id": "iphone-17-pro-max-256-gb-usado",
    "nuevo": true,
    "alta": "2026-11-27",
+   "specs": {
+    "pantalla": "6,9\"",
+    "traseras": [
+     [
+      "48 MP",
+      "principal"
+     ],
+     [
+      "48 MP",
+      "ultra gran angular"
+     ],
+     [
+      "48 MP",
+      "teleobjetivo 4x"
+     ]
+    ],
+    "frontal": "18 MP",
+    "bateria": "Hasta 37 h",
+    "bat_nota": "de video"
+   }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 17 Pro Max",
+   "det": "256 GB · Plata · batería 100 % · 2 meses de uso 56 ciclos",
+   "precio": 2249000,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-17-pro-max-256-gb-usado-2.jpg",
+   "id": "iphone-17-pro-max-256-gb-usado-2",
+   "nuevo": true,
+   "alta": "2026-11-28",
    "specs": {
     "pantalla": "6,9\"",
     "traseras": [
@@ -3264,19 +3500,6 @@
    "id": "contadora-de-billetes-daewoo",
    "nuevo": false,
    "tp": "TP00195",
-   "alta": "2026-11-04"
-  },
-  {
-   "rubro": "tv",
-   "sub": "Soportes para TV",
-   "nombre": "Soporte fijo para TV Netmak NM-ST21",
-   "det": "14\" a 43\" · VESA 200",
-   "precio": 20400,
-   "tag": null,
-   "foto": "fotos/a-fd8e2ca0e455de3361ec9759c0d02aad.jpg",
-   "id": "soporte-fijo-para-tv-netmak-nm-st21",
-   "nuevo": false,
-   "tp": "TP00196",
    "alta": "2026-11-04"
   },
   {
