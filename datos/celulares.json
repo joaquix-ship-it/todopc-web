@@ -1,18 +1,7 @@
 {
- "generado": "2026-12-01T16:52:27",
+ "generado": "2026-12-01T16:52:56",
  "origen": "Precios App",
  "productos": [
-  {
-   "id": "iphone-13-128-gb",
-   "rubro": "celulares",
-   "sub": "iPhone",
-   "nombre": "iPhone 13",
-   "det": "128 GB · Nuevo sellado",
-   "precio": 939000,
-   "tag": null,
-   "foto": null,
-   "ingreso": "2026-08-03 00:07:49"
-  },
   {
    "id": "iphone-15-128-gb",
    "rubro": "celulares",
