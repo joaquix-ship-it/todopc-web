@@ -1,5 +1,5 @@
 {
- "fecha": "2026-11-30",
+ "fecha": "2026-12-01",
  "productos": [
   {
    "rubro": "celulares",
@@ -1511,19 +1511,6 @@
    "id": "estabilizador-de-tension-forza-900-va",
    "nuevo": false,
    "tp": "TP00039",
-   "alta": "2026-11-01"
-  },
-  {
-   "rubro": "energia",
-   "sub": "UPS",
-   "nombre": "UPS Forza 500 VA",
-   "det": "Batería de respaldo para cortes de luz · NT-502A",
-   "precio": 95000,
-   "tag": null,
-   "foto": "fotos/a-1810e0e7f6972f9825e1a1b34bed40cb.jpg",
-   "id": "ups-forza-500-va",
-   "nuevo": false,
-   "tp": "TP00040",
    "alta": "2026-11-01"
   },
   {
@@ -4142,15 +4129,15 @@
   {
    "rubro": "parlantes",
    "sub": "Portátiles",
-   "nombre": "Parlante Bluetooth Soul Pets Oso (rosa/Verde/Marron)",
+   "nombre": "Parlante Bluetooth Soul Pets Oso (marron/Rosa/Verde)",
    "det": "",
    "precio": 41000,
    "tag": null,
    "foto": "fotos/a-063ba2ad5ec49c805d4181f528fb1667.jpg",
-   "id": "parlante-bluetooth-soul-pets-oso-rosa-verde-marron",
+   "id": "parlante-bluetooth-soul-pets-oso-marron-rosa-verde",
    "nuevo": false,
    "tp": "TP00251",
-   "alta": "2026-11-27"
+   "alta": "2026-12-01"
   },
   {
    "rubro": "parlantes",
