@@ -46,3 +46,18 @@ test('rechaza datos con forma inválida', () => {
   assert.equal(listaDesdeWeb({ generado: '2026-11-07', productos: [] }), null);
   assert.equal(listaDesdeWeb({ generado: '2026-11-07', productos: [{ id: 1, precio: 'x' }] }), null);
 });
+
+test('un equipo ingresando (sin precio) o vendido no tira abajo la lista: se saltea solo ese', () => {
+  const l = listaDesdeWeb({
+    ...web,
+    productos: [
+      ...web.productos,
+      { id: 'ingresa', rubro: 'celulares', sub: 'Samsung', nombre: 'Galaxy A57', det: '256 GB', precio: null, tag: null, estado: 'ingresando' },
+      { id: 'vendido', rubro: 'celulares', sub: 'Usados', nombre: 'iPhone 17 Pro Max', det: '256 GB', precio: 2199000, tag: 'usado', estado: 'vendido' },
+    ],
+  });
+  assert.ok(l);
+  assert.equal(buscarEquipo(l, 'ingresa'), undefined);
+  assert.equal(buscarEquipo(l, 'vendido'), undefined);
+  assert.equal(buscarEquipo(l, 'moto-g57')?.precio, 469000);
+});

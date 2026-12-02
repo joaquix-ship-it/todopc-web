@@ -33,8 +33,8 @@ const esTexto = (v: unknown): v is string => typeof v === 'string';
 function aCelular(v: unknown): Celular | null {
   if (typeof v !== 'object' || v === null) return null;
   const o = v as Record<string, unknown>;
-  const { id, sub, nombre, det, precio } = o;
-  if (!esTexto(id) || !esTexto(sub) || !esTexto(nombre) || typeof precio !== 'number') return null;
+  const { id, sub, nombre, det, precio, estado } = o;
+  if (!esTexto(id) || !esTexto(sub) || !esTexto(nombre) || typeof precio !== 'number' || estado) return null;
   return { id, sub, nombre, det: esTexto(det) ? det : '', precio };
 }
 
@@ -57,7 +57,6 @@ export function listaDesdeWeb(datos: unknown): Lista | null {
   const { productos, generado } = datos as Record<string, unknown>;
   if (!Array.isArray(productos)) return null;
   const celulares = productos.map(aCelular);
-  if (celulares.some((c) => c === null)) return null;
   const validos = celulares.filter((c): c is Celular => c !== null && c.precio > 0);
   if (validos.length === 0) return null;
 
