@@ -1,34 +1,6 @@
 {
- "fecha": "2026-12-01",
+ "fecha": "2026-12-02",
  "productos": [
-  {
-   "rubro": "celulares",
-   "sub": "iPhone",
-   "nombre": "iPhone 13",
-   "det": "128 GB · Nuevo sellado",
-   "precio": 939000,
-   "tag": null,
-   "foto": "fotos/cel-iphone-13-128-gb.jpg",
-   "id": "iphone-13-128-gb",
-   "nuevo": false,
-   "alta": "2026-11-01",
-   "specs": {
-    "pantalla": "6,1\"",
-    "traseras": [
-     [
-      "12 MP",
-      "principal"
-     ],
-     [
-      "12 MP",
-      "ultra gran angular"
-     ]
-    ],
-    "frontal": "12 MP",
-    "bateria": "Hasta 19 h",
-    "bat_nota": "de video"
-   }
-  },
   {
    "rubro": "celulares",
    "sub": "iPhone",
@@ -336,13 +308,26 @@
   {
    "rubro": "celulares",
    "sub": "Samsung",
+   "nombre": "Galaxy S26 Ultra",
+   "det": "256 GB · 12 GB RAM",
+   "precio": 1950000,
+   "tag": "llego",
+   "foto": "fotos/cel-galaxy-s26-ultra-256-gb.jpg",
+   "id": "galaxy-s26-ultra-256-gb",
+   "nuevo": true,
+   "alta": "2026-11-28"
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Samsung",
    "nombre": "Galaxy A57",
    "det": "256 GB",
-   "precio": 889000,
+   "precio": null,
    "tag": null,
    "foto": "fotos/cel-galaxy-a57-256-gb.jpg",
    "id": "galaxy-a57-256-gb",
    "nuevo": false,
+   "estado": "ingresando",
    "alta": "2026-11-01",
    "specs": {
     "pantalla": "6,7\"",
@@ -364,18 +349,6 @@
     "bateria": "5.000",
     "bat_nota": "mAh"
    }
-  },
-  {
-   "rubro": "celulares",
-   "sub": "Samsung",
-   "nombre": "Galaxy S26 Ultra",
-   "det": "256 GB · 12 GB RAM",
-   "precio": 1950000,
-   "tag": "llego",
-   "foto": "fotos/cel-galaxy-s26-ultra-256-gb.jpg",
-   "id": "galaxy-s26-ultra-256-gb",
-   "nuevo": true,
-   "alta": "2026-11-28"
   },
   {
    "rubro": "celulares",
@@ -1043,6 +1016,7 @@
    "foto": "fotos/cel-iphone-17-pro-max-256-gb-usado.jpg",
    "id": "iphone-17-pro-max-256-gb-usado",
    "nuevo": true,
+   "estado": "vendido",
    "alta": "2026-11-27",
    "specs": {
     "pantalla": "6,9\"",
@@ -1075,6 +1049,7 @@
    "foto": "fotos/cel-iphone-17-pro-max-256-gb-usado-2.jpg",
    "id": "iphone-17-pro-max-256-gb-usado-2",
    "nuevo": true,
+   "estado": "vendido",
    "alta": "2026-11-28",
    "specs": {
     "pantalla": "6,9\"",
