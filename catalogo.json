@@ -2448,19 +2448,6 @@
    "alta": "2026-11-01"
   },
   {
-   "rubro": "celulares",
-   "sub": "Nokia",
-   "nombre": "Celular Nokia 106 4G",
-   "det": "Dual SIM · Radio FM",
-   "precio": 45000,
-   "tag": null,
-   "foto": "fotos/a-b4f42664751cf911a9848428671c89ac.jpg",
-   "id": "celular-nokia-106-4g",
-   "nuevo": false,
-   "tp": "TP00117",
-   "alta": "2026-11-01"
-  },
-  {
    "rubro": "auriculares",
    "sub": "Vincha",
    "nombre": "Auriculares vincha Bluetooth Ven-Dens VD-HP010",
