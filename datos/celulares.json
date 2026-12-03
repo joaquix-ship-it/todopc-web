@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T16:52:56",
+ "generado": "2026-12-03T10:26:50",
  "origen": "Precios App",
  "productos": [
   {
@@ -107,10 +107,21 @@
    "sub": "Samsung",
    "nombre": "Galaxy A37",
    "det": "256 GB",
-   "precio": 779000,
+   "precio": 799000,
    "tag": null,
    "foto": null,
    "ingreso": "2026-08-31 12:47:32"
+  },
+  {
+   "id": "galaxy-a57-256-gb",
+   "rubro": "celulares",
+   "sub": "Samsung",
+   "nombre": "Galaxy A57",
+   "det": "256 GB",
+   "precio": 889000,
+   "tag": null,
+   "foto": null,
+   "ingreso": "2026-06-26 14:10:26"
   },
   {
    "id": "galaxy-s26-ultra-256-gb",
@@ -124,24 +135,12 @@
    "ingreso": "2026-11-18 11:24:41"
   },
   {
-   "id": "galaxy-a57-256-gb",
-   "rubro": "celulares",
-   "sub": "Samsung",
-   "nombre": "Galaxy A57",
-   "det": "256 GB",
-   "precio": null,
-   "tag": null,
-   "foto": null,
-   "ingreso": "2026-06-26 14:10:26",
-   "estado": "ingresando"
-  },
-  {
    "id": "moto-e15-64-gb",
    "rubro": "celulares",
    "sub": "Motorola",
    "nombre": "Moto E15",
    "det": "64 GB",
-   "precio": 229000,
+   "precio": 239000,
    "tag": null,
    "foto": null,
    "ingreso": "2026-07-10 21:30:48"
@@ -441,8 +440,7 @@
    "precio": 2199000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-11-27 21:29:28",
-   "estado": "vendido"
+   "ingreso": "2026-11-27 21:29:28"
   },
   {
    "id": "iphone-17-pro-max-256-gb-usado-2",
@@ -453,8 +451,7 @@
    "precio": 2249000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-11-26 17:22:57",
-   "estado": "vendido"
+   "ingreso": "2026-11-26 17:22:57"
   }
  ]
 }
