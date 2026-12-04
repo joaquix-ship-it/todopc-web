@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T10:55:46",
+ "generado": "2026-12-04T09:20:48",
  "origen": "Precios App",
  "productos": [
   {
@@ -113,6 +113,17 @@
    "ingreso": "2026-08-31 12:47:32"
   },
   {
+   "id": "galaxy-a57-256-gb",
+   "rubro": "celulares",
+   "sub": "Samsung",
+   "nombre": "Galaxy A57",
+   "det": "256 GB",
+   "precio": 889000,
+   "tag": null,
+   "foto": null,
+   "ingreso": "2026-06-26 14:10:26"
+  },
+  {
    "id": "galaxy-s26-ultra-256-gb",
    "rubro": "celulares",
    "sub": "Samsung",
@@ -122,18 +133,6 @@
    "tag": null,
    "foto": null,
    "ingreso": "2026-11-18 11:24:41"
-  },
-  {
-   "id": "galaxy-a57-256-gb",
-   "rubro": "celulares",
-   "sub": "Samsung",
-   "nombre": "Galaxy A57",
-   "det": "256 GB",
-   "precio": null,
-   "tag": null,
-   "foto": null,
-   "ingreso": "2026-06-26 14:10:26",
-   "estado": "ingresando"
   },
   {
    "id": "moto-e15-64-gb",
@@ -331,8 +330,7 @@
    "precio": 1129000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-11-27 21:23:49",
-   "estado": "vendido"
+   "ingreso": "2026-11-27 21:23:49"
   },
   {
    "id": "iphone-16-128-gb-usado",
@@ -409,8 +407,7 @@
    "precio": 1399000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-11-27 21:24:59",
-   "estado": "vendido"
+   "ingreso": "2026-11-27 21:24:59"
   },
   {
    "id": "iphone-17-256-gb-usado",
@@ -454,8 +451,7 @@
    "precio": 2199000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-11-27 21:29:28",
-   "estado": "vendido"
+   "ingreso": "2026-11-27 21:29:28"
   },
   {
    "id": "iphone-17-pro-max-256-gb-usado-2",
@@ -466,8 +462,7 @@
    "precio": 2249000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-11-26 17:22:57",
-   "estado": "vendido"
+   "ingreso": "2026-11-26 17:22:57"
   }
  ]
 }
