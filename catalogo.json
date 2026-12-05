@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-04",
+ "fecha": "2026-12-05",
  "productos": [
   {
    "rubro": "celulares",
@@ -308,13 +308,26 @@
   {
    "rubro": "celulares",
    "sub": "Samsung",
+   "nombre": "Galaxy S26 Ultra",
+   "det": "256 GB · 12 GB RAM",
+   "precio": 1950000,
+   "tag": "llego",
+   "foto": "fotos/cel-galaxy-s26-ultra-256-gb.jpg",
+   "id": "galaxy-s26-ultra-256-gb",
+   "nuevo": false,
+   "alta": "2026-11-28"
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Samsung",
    "nombre": "Galaxy A57",
    "det": "256 GB",
-   "precio": 889000,
+   "precio": null,
    "tag": null,
    "foto": "fotos/cel-galaxy-a57-256-gb.jpg",
    "id": "galaxy-a57-256-gb",
    "nuevo": false,
+   "estado": "ingresando",
    "alta": "2026-11-01",
    "specs": {
     "pantalla": "6,7\"",
@@ -336,18 +349,6 @@
     "bateria": "5.000",
     "bat_nota": "mAh"
    }
-  },
-  {
-   "rubro": "celulares",
-   "sub": "Samsung",
-   "nombre": "Galaxy S26 Ultra",
-   "det": "256 GB · 12 GB RAM",
-   "precio": 1950000,
-   "tag": "llego",
-   "foto": "fotos/cel-galaxy-s26-ultra-256-gb.jpg",
-   "id": "galaxy-s26-ultra-256-gb",
-   "nuevo": false,
-   "alta": "2026-11-28"
   },
   {
    "rubro": "celulares",
@@ -619,6 +620,7 @@
    "foto": "fotos/cel-iphone-13-128-gb-usado.jpg",
    "id": "iphone-13-128-gb-usado",
    "nuevo": true,
+   "estado": "vendido",
    "alta": "2026-12-03",
    "specs": {
     "pantalla": "6,1\"",
@@ -647,6 +649,7 @@
    "foto": "fotos/cel-iphone-15-128-gb-usado.jpg",
    "id": "iphone-15-128-gb-usado",
    "nuevo": false,
+   "estado": "vendido",
    "alta": "2026-11-01",
    "specs": {
     "pantalla": "6,1\"",
@@ -731,6 +734,7 @@
    "foto": "fotos/cel-iphone-15-pro-128-gb-usado.jpg",
    "id": "iphone-15-pro-128-gb-usado",
    "nuevo": true,
+   "estado": "vendido",
    "alta": "2026-11-28",
    "specs": {
     "pantalla": "6,1\"",
@@ -939,6 +943,7 @@
    "foto": "fotos/cel-iphone-16-pro-128-gb-usado-3.jpg",
    "id": "iphone-16-pro-128-gb-usado-3",
    "nuevo": true,
+   "estado": "vendido",
    "alta": "2026-11-28",
    "specs": {
     "pantalla": "6,3\"",
@@ -999,6 +1004,7 @@
    "foto": "fotos/cel-iphone-16-pro-max-256-gb-usado.jpg",
    "id": "iphone-16-pro-max-256-gb-usado",
    "nuevo": false,
+   "estado": "vendido",
    "alta": "2026-11-21"
   },
   {
@@ -1043,6 +1049,7 @@
    "foto": "fotos/cel-iphone-17-pro-max-256-gb-usado.jpg",
    "id": "iphone-17-pro-max-256-gb-usado",
    "nuevo": true,
+   "estado": "vendido",
    "alta": "2026-11-27",
    "specs": {
     "pantalla": "6,9\"",
@@ -1075,6 +1082,7 @@
    "foto": "fotos/cel-iphone-17-pro-max-256-gb-usado-2.jpg",
    "id": "iphone-17-pro-max-256-gb-usado-2",
    "nuevo": true,
+   "estado": "vendido",
    "alta": "2026-11-28",
    "specs": {
     "pantalla": "6,9\"",
