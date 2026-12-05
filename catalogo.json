@@ -1121,19 +1121,6 @@
   {
    "rubro": "parlantes",
    "sub": "Portátiles",
-   "nombre": "Parlante JBL Go 4",
-   "det": "Bluetooth · Resistente al agua",
-   "precio": 109000,
-   "tag": null,
-   "foto": "fotos/a-e9880ec2e0ea3a3fc85fc2c6a4de990c.jpg",
-   "id": "parlante-jbl-go-4",
-   "nuevo": false,
-   "tp": "TP00003",
-   "alta": "2026-11-01"
-  },
-  {
-   "rubro": "parlantes",
-   "sub": "Portátiles",
    "nombre": "Parlante JBL Flip 7",
    "det": "Bluetooth · Resistente al agua",
    "precio": 259000,
@@ -4133,6 +4120,32 @@
    "nuevo": false,
    "tp": "TP00256",
    "alta": "2026-12-03"
+  },
+  {
+   "rubro": "mouses",
+   "sub": "Combos teclado y mouse",
+   "nombre": "Combo Teclao y Mouse Inalámbrico Genius KM-8101",
+   "det": "",
+   "precio": 35000,
+   "tag": null,
+   "foto": "fotos/a-305805a9732da276413a097b321d6529.jpg",
+   "id": "combo-teclao-y-mouse-inalambrico-genius-km-8101",
+   "nuevo": false,
+   "tp": "TP00257",
+   "alta": "2026-12-05"
+  },
+  {
+   "rubro": "parlantes",
+   "sub": "Portátiles",
+   "nombre": "Parlante JBL Go 5 Negro",
+   "det": "",
+   "precio": 99000,
+   "tag": null,
+   "foto": "fotos/a-7e654f0b967576ac4fcd66ab12fb1a38.jpg",
+   "id": "parlante-jbl-go-5-negro",
+   "nuevo": false,
+   "tp": "TP00258",
+   "alta": "2026-12-05"
   }
  ]
 }
