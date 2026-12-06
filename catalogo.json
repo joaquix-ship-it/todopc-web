@@ -2234,9 +2234,7 @@
    "id": "joystick-ps5-dualsense-original-blanco",
    "nuevo": false,
    "tp": "TP00098",
-   "alta": "2026-11-01",
-   "estado": "agotado",
-   "franja": "VENDIDAS · REINGRESAN PRONTO"
+   "alta": "2026-11-01"
   },
   {
    "rubro": "gaming",
@@ -3900,7 +3898,9 @@
    "id": "consola-playstation-5-digital-edition",
    "nuevo": true,
    "tp": "TP00235",
-   "alta": "2026-11-06"
+   "alta": "2026-11-06",
+   "estado": "agotado",
+   "franja": "VENDIDAS · REINGRESAN PRONTO"
   },
   {
    "rubro": "parlantes",
