@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T09:58:38",
+ "generado": "2026-12-10T09:58:51",
  "origen": "Precios App",
  "productos": [
   {
@@ -113,6 +113,17 @@
    "ingreso": "2026-08-31 12:47:32"
   },
   {
+   "id": "galaxy-a57-256-gb",
+   "rubro": "celulares",
+   "sub": "Samsung",
+   "nombre": "Galaxy A57",
+   "det": "256 GB",
+   "precio": 889000,
+   "tag": null,
+   "foto": null,
+   "ingreso": "2026-06-26 14:10:26"
+  },
+  {
    "id": "galaxy-s26-ultra-256-gb",
    "rubro": "celulares",
    "sub": "Samsung",
@@ -122,18 +133,6 @@
    "tag": null,
    "foto": null,
    "ingreso": "2026-11-18 11:24:41"
-  },
-  {
-   "id": "galaxy-a57-256-gb",
-   "rubro": "celulares",
-   "sub": "Samsung",
-   "nombre": "Galaxy A57",
-   "det": "256 GB",
-   "precio": null,
-   "tag": null,
-   "foto": null,
-   "ingreso": "2026-06-26 14:10:26",
-   "estado": "ingresando"
   },
   {
    "id": "moto-e15-64-gb",
