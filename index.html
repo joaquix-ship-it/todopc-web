@@ -972,7 +972,6 @@ function vRubro(id) {
         <button class="icon-btn" type="button" id="share" aria-label="Copiar link de ${esc(r.nombre)}">${ico('share', 20)}</button></div>
       ${filtro}
       ${id === 'celulares' ? promoCel(subSel) : ''}
-      ${(n => n ? `<p class="vend-semana"><svg width='15' height='15' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M5 12.5l4.5 4.5L19 7.5'/></svg>${n} vendido${n === 1 ? '' : 's'} esta semana</p>` : '')(ps.filter(p => p.estado === 'vendido').length)}
       ${id === 'celulares' ? tmBan() : ''}
       ${demo ? '<div class="nota">Rubro de ejemplo. Se completa con los productos que marques en TODO PC Listas.</div>' : ''}
       ${herramientas()}
