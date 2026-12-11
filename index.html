@@ -454,6 +454,8 @@ a.tm-cta { text-decoration: none; text-align: center; padding: 0 14px; }
 .item .estado-foto { top: 5px; left: 5px; padding: 5px 6px; font-size: 8px; letter-spacing: .5px; }
 .foto .estado-foto { top: 16px; left: 16px; font-size: 12px; padding: 9px 13px; }
 .con-estado .ph img, .ficha .foto.con-estado img { opacity: .55; filter: grayscale(.6); }
+.llega { display: block; font-size: 13px; font-weight: 700; color: #7A4E00; }
+.ficha .llega { font-size: 15px; margin-bottom: 2px; }
 .vend-semana { margin: 0; display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; color: var(--muted, #5A6B80); }
 .vend-semana svg { color: var(--green, #1E7B34); }
 .pr.tachado { text-decoration: line-through; text-decoration-thickness: 2px; color: var(--faint); }
@@ -589,7 +591,7 @@ const llegaTxt = (p, sin) => {
   if (dias === 1) return 'Llega mañana';
   return dias < 7 ? `Llega el ${DIAS_W[d.getDay()]} ${d.getDate()}` : `Llega el ${d.getDate()}/${d.getMonth() + 1}`;
 };
-const precio = p => EST_TXT[p.estado] && fmt(p.precio) ? `<span class="pr tachado">${fmt(p.precio)}</span>` : fmt(p.precio) ? `<span class="pr">${fmt(p.precio)}</span>` : `<span class="pr sin">${ingresa(p) ? llegaTxt(p, 'Ingresa pronto') : 'Consultar precio'}</span>`;
+const precio = p => EST_TXT[p.estado] && fmt(p.precio) ? `<span class="pr tachado">${fmt(p.precio)}</span>` : fmt(p.precio) ? `${ingresa(p) ? `<span class="llega">${llegaTxt(p, 'Ingresa pronto')}</span>` : ''}<span class="pr">${fmt(p.precio)}</span>` : `<span class="pr sin">${ingresa(p) ? llegaTxt(p, 'Ingresa pronto') : 'Consultar precio'}</span>`;
 const badge = p => BADGE[p.tag] ? `<span class="badge ${p.tag}">${BADGE[p.tag]}</span>` : '';
 const itemLista = p => `<a class="item${EST_TXT[p.estado] ? ' con-estado' : ''}" href="#p-${p.id}"><div class="ph">${foto(p, 30)}${estadoFoto(p)}</div><div class="bd">${badge(p)}<span class="nm">${esc(p.nombre)}</span>${p.det ? `<span class="dt">${esc(p.det)}</span>` : ''}${precio(p)}</div><span class="chev">${ico('chev', 18, 2.4)}</span></a>`;
 const itemGrilla = p => `<a class="card${EST_TXT[p.estado] ? ' con-estado' : ''}" href="#p-${p.id}"><div class="ph">${foto(p, 34)}${estadoFoto(p)}</div><div class="bd">${badge(p)}<span class="nm">${esc(p.nombre)}</span>${p.det ? `<span class="dt">${esc(p.det)}</span>` : ''}${precio(p)}</div></a>`;
@@ -1039,7 +1041,7 @@ function vFicha(p) {
       <div class="fcol2">
       <div class="rh">
         <div class="datos">${badge(p)}<h1>${esc(p.nombre)}</h1>${p.det ? `<span class="dt">${esc(p.det)}</span>` : ''}
-          ${est ? `${pr ? `<span class="pr tachado">${pr}</span>` : ''}<div class="est-aviso ${p.estado}">${p.estado === 'vendido' ? 'Este equipo ya se vendió. Escribinos y te ofrecemos uno similar.' : 'Agotado por ahora. Escribinos y te avisamos cuando vuelva.'}</div>` : pr ? `<span class="pr">${pr}</span><span class="cq">Contado / transferencia</span><span class="como">Te confirmamos stock por WhatsApp.</span>` : `<span class="pr sin" style="font-size:18px">${ingresa(p) ? llegaTxt(p, 'Ingresa muy pronto') : 'Consultá el precio'}</span>`}</div>
+          ${est ? `${pr ? `<span class="pr tachado">${pr}</span>` : ''}<div class="est-aviso ${p.estado}">${p.estado === 'vendido' ? 'Este equipo ya se vendió. Escribinos y te ofrecemos uno similar.' : 'Agotado por ahora. Escribinos y te avisamos cuando vuelva.'}</div>` : pr ? `${ingresa(p) ? `<span class="llega">${llegaTxt(p, 'Ingresa muy pronto')}</span>` : ''}<span class="pr">${pr}</span><span class="cq">Contado / transferencia</span><span class="como">Te confirmamos stock por WhatsApp.</span>` : `<span class="pr sin" style="font-size:18px">${ingresa(p) ? llegaTxt(p, 'Ingresa muy pronto') : 'Consultá el precio'}</span>`}</div>
         <button class="icon-btn" type="button" id="share" aria-label="Copiar link de este producto">${ico('share', 20)}</button>
       </div>
       ${p.rubro === 'celulares' && !est ? promoCel(p.sub) : ''}
@@ -1107,7 +1109,7 @@ function mezclarCelulares(pub) {
   const nuevos = lista.map(p => {
     const e = porId[p.id], b = e || porId[p.id.replace(/-\d+$/, '')] || {};
     return { ...(e || {}), rubro: 'celulares', id: p.id, sub: tit(p.sub), nombre: p.nombre, det: p.det || '',
-      precio: p.estado === 'ingresando' ? null : p.precio, tag: p.tag || null, estado: p.estado || null, llega: p.llega || null, orden: p.orden ?? null, foto: fotoCel(p, b, DATA.banco), specs: b.specs,
+      precio: p.precio > 0 ? p.precio : null, tag: p.tag || null, estado: p.estado || null, llega: p.llega || null, orden: p.orden ?? null, foto: fotoCel(p, b, DATA.banco), specs: b.specs,
       nuevo: e ? e.nuevo : true, alta: e ? e.alta : String(p.ingreso || '').slice(0, 10) };
   });
   const clave = ps => JSON.stringify(ps.map(p => [p.id, p.precio, p.det, p.nombre, p.sub, p.tag, p.estado || null, p.foto || null]));
