@@ -454,6 +454,8 @@ a.tm-cta { text-decoration: none; text-align: center; padding: 0 14px; }
 .item .estado-foto { top: 5px; left: 5px; padding: 5px 6px; font-size: 8px; letter-spacing: .5px; }
 .foto .estado-foto { top: 16px; left: 16px; font-size: 12px; padding: 9px 13px; }
 .con-estado .ph img, .ficha .foto.con-estado img { opacity: .55; filter: grayscale(.6); }
+.vend-semana { margin: 0; display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; color: var(--muted, #5A6B80); }
+.vend-semana svg { color: var(--green, #1E7B34); }
 .pr.tachado { text-decoration: line-through; text-decoration-thickness: 2px; color: var(--faint); }
 .est-aviso { margin-top: 12px; padding: 12px 14px; border-radius: 14px; background: #FDECEA; color: #7A1A12; font-size: 15px; font-weight: 700; line-height: 1.4; }
 .est-aviso.agotado { background: #EEF1F5; color: #344054; }
@@ -562,11 +564,11 @@ function coincide(p, q, campo = '_w') {
 
 function ordenar(ps) {
   const c = [...ps];
-  const pv = p => p.precio == null ? Infinity : p.precio;
+  const pv = p => p.precio ?? p.orden ?? Infinity;   // Ingresando: el lugar de su precio, aunque no se muestre
   if (orden === 'precio-asc') c.sort((a, b) => pv(a) - pv(b));
-  if (orden === 'precio-desc') c.sort((a, b) => (b.precio ?? -1) - (a.precio ?? -1));
+  if (orden === 'precio-desc') c.sort((a, b) => (b.precio ?? b.orden ?? -1) - (a.precio ?? a.orden ?? -1));
   if (orden === 'nombre') c.sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
-  c.sort((a, b) => !!a.estado - !!b.estado);   // vendidos y agotados, al final
+  c.sort((a, b) => !!EST_TXT[a.estado] - !!EST_TXT[b.estado]);   // vendidos y agotados, al final; los Ingresando quedan en su lugar
   return c;
 }
 
@@ -970,6 +972,7 @@ function vRubro(id) {
         <button class="icon-btn" type="button" id="share" aria-label="Copiar link de ${esc(r.nombre)}">${ico('share', 20)}</button></div>
       ${filtro}
       ${id === 'celulares' ? promoCel(subSel) : ''}
+      ${(n => n ? `<p class="vend-semana"><svg width='15' height='15' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M5 12.5l4.5 4.5L19 7.5'/></svg>${n} vendido${n === 1 ? '' : 's'} esta semana</p>` : '')(ps.filter(p => p.estado === 'vendido').length)}
       ${id === 'celulares' ? tmBan() : ''}
       ${demo ? '<div class="nota">Rubro de ejemplo. Se completa con los productos que marques en TODO PC Listas.</div>' : ''}
       ${herramientas()}
@@ -1105,7 +1108,7 @@ function mezclarCelulares(pub) {
   const nuevos = lista.map(p => {
     const e = porId[p.id], b = e || porId[p.id.replace(/-\d+$/, '')] || {};
     return { ...(e || {}), rubro: 'celulares', id: p.id, sub: tit(p.sub), nombre: p.nombre, det: p.det || '',
-      precio: p.estado === 'ingresando' ? null : p.precio, tag: p.tag || null, estado: p.estado || null, llega: p.llega || null, foto: fotoCel(p, b, DATA.banco), specs: b.specs,
+      precio: p.estado === 'ingresando' ? null : p.precio, tag: p.tag || null, estado: p.estado || null, llega: p.llega || null, orden: p.orden ?? null, foto: fotoCel(p, b, DATA.banco), specs: b.specs,
       nuevo: e ? e.nuevo : true, alta: e ? e.alta : String(p.ingreso || '').slice(0, 10) };
   });
   const clave = ps => JSON.stringify(ps.map(p => [p.id, p.precio, p.det, p.nombre, p.sub, p.tag, p.estado || null, p.foto || null]));
