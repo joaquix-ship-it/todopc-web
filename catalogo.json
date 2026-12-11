@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "productos": [
   {
    "rubro": "celulares",
@@ -820,6 +820,38 @@
   {
    "rubro": "celulares",
    "sub": "Usados",
+   "nombre": "iPhone 15 Pro",
+   "det": "128 GB · Titanio Negro · batería 87 %",
+   "precio": 1149000,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-15-pro-128-gb-usado-2.jpg",
+   "id": "iphone-15-pro-128-gb-usado-2",
+   "nuevo": true,
+   "alta": "2026-12-11",
+   "specs": {
+    "pantalla": "6,1\"",
+    "traseras": [
+     [
+      "48 MP",
+      "principal"
+     ],
+     [
+      "12 MP",
+      "ultra gran angular"
+     ],
+     [
+      "12 MP",
+      "teleobjetivo 3x"
+     ]
+    ],
+    "frontal": "12 MP",
+    "bateria": "Hasta 23 h",
+    "bat_nota": "de video"
+   }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
    "nombre": "iPhone 16",
    "det": "128 GB · Blanco · batería 92 %",
    "precio": 1199000,
@@ -1106,15 +1138,111 @@
   {
    "rubro": "celulares",
    "sub": "Usados",
+   "nombre": "iPhone 17 Pro",
+   "det": "256 GB · Plata · batería 96 %",
+   "precio": 1949000,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-17-pro-256-gb-usado-2.jpg",
+   "id": "iphone-17-pro-256-gb-usado-2",
+   "nuevo": true,
+   "alta": "2026-12-11",
+   "specs": {
+    "pantalla": "6,3\"",
+    "traseras": [
+     [
+      "48 MP",
+      "principal"
+     ],
+     [
+      "48 MP",
+      "ultra gran angular"
+     ],
+     [
+      "48 MP",
+      "teleobjetivo 4x"
+     ]
+    ],
+    "frontal": "18 MP",
+    "bateria": "Hasta 31 h",
+    "bat_nota": "de video"
+   }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 17 Pro",
+   "det": "256 GB · Plata · batería 100 % · 3 meses de uso",
+   "precio": 1999000,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-17-pro-256-gb-usado-3.jpg",
+   "id": "iphone-17-pro-256-gb-usado-3",
+   "nuevo": true,
+   "alta": "2026-12-11",
+   "specs": {
+    "pantalla": "6,3\"",
+    "traseras": [
+     [
+      "48 MP",
+      "principal"
+     ],
+     [
+      "48 MP",
+      "ultra gran angular"
+     ],
+     [
+      "48 MP",
+      "teleobjetivo 4x"
+     ]
+    ],
+    "frontal": "18 MP",
+    "bateria": "Hasta 31 h",
+    "bat_nota": "de video"
+   }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
    "nombre": "iPhone 17 Pro Max",
-   "det": "256 GB · Naranja Cósmico · batería 99 %",
+   "det": "256 GB · Azul Profundo · batería 99 %",
    "precio": 2199000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-17-pro-max-256-gb-usado.jpg",
    "id": "iphone-17-pro-max-256-gb-usado",
    "nuevo": true,
-   "estado": "vendido",
    "alta": "2026-11-27",
+   "specs": {
+    "pantalla": "6,9\"",
+    "traseras": [
+     [
+      "48 MP",
+      "principal"
+     ],
+     [
+      "48 MP",
+      "ultra gran angular"
+     ],
+     [
+      "48 MP",
+      "teleobjetivo 4x"
+     ]
+    ],
+    "frontal": "18 MP",
+    "bateria": "Hasta 37 h",
+    "bat_nota": "de video"
+   }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 17 Pro Max",
+   "det": "256 GB · Naranja Cósmico · batería 99 %",
+   "precio": 2199000,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-17-pro-max-256-gb-usado-2.jpg",
+   "id": "iphone-17-pro-max-256-gb-usado-2",
+   "nuevo": true,
+   "estado": "vendido",
+   "alta": "2026-11-28",
    "specs": {
     "pantalla": "6,9\"",
     "traseras": [
@@ -1143,11 +1271,11 @@
    "det": "256 GB · Plata · batería 100 % · 2 meses de uso 56 ciclos",
    "precio": 2249000,
    "tag": "usado",
-   "foto": "fotos/cel-iphone-17-pro-max-256-gb-usado-2.jpg",
-   "id": "iphone-17-pro-max-256-gb-usado-2",
-   "nuevo": true,
+   "foto": "fotos/cel-iphone-17-pro-max-256-gb-usado-3.jpg",
+   "id": "iphone-17-pro-max-256-gb-usado-3",
+   "nuevo": false,
    "estado": "vendido",
-   "alta": "2026-11-28",
+   "alta": "2026-12-11",
    "specs": {
     "pantalla": "6,9\"",
     "traseras": [
@@ -1166,6 +1294,106 @@
     ],
     "frontal": "18 MP",
     "bateria": "Hasta 37 h",
+    "bat_nota": "de video"
+   }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 13",
+   "det": "128 GB · Medianoche · batería 86 %",
+   "precio": null,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-13-128-gb-usado-3.jpg",
+   "id": "iphone-13-128-gb-usado-3",
+   "nuevo": true,
+   "estado": "ingresando",
+   "alta": "2026-12-11",
+   "specs": {
+    "pantalla": "6,1\"",
+    "traseras": [
+     [
+      "12 MP",
+      "principal"
+     ],
+     [
+      "12 MP",
+      "ultra gran angular"
+     ]
+    ],
+    "frontal": "12 MP",
+    "bateria": "Hasta 19 h",
+    "bat_nota": "de video"
+   }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 13 Pro",
+   "det": "256 GB · Plata · batería 100 % · Batería reemplazada orig",
+   "precio": null,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-13-pro-256-gb-usado.jpg",
+   "id": "iphone-13-pro-256-gb-usado",
+   "nuevo": true,
+   "estado": "ingresando",
+   "alta": "2026-12-11"
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 14",
+   "det": "128 GB · Blanco Estelar · batería 100 % · Batería reemplazada por orig",
+   "precio": null,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-14-128-gb-usado-2.jpg",
+   "id": "iphone-14-128-gb-usado-2",
+   "nuevo": true,
+   "estado": "ingresando",
+   "alta": "2026-12-11",
+   "specs": {
+    "pantalla": "6,1\"",
+    "traseras": [
+     [
+      "12 MP",
+      "principal"
+     ],
+     [
+      "12 MP",
+      "ultra gran angular"
+     ]
+    ],
+    "frontal": "12 MP",
+    "bateria": "Hasta 20 h",
+    "bat_nota": "de video"
+   }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 14",
+   "det": "128 GB · Medianoche · batería 100 % · Batería reemplazada orig",
+   "precio": null,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-14-128-gb-usado-3.jpg",
+   "id": "iphone-14-128-gb-usado-3",
+   "nuevo": true,
+   "estado": "ingresando",
+   "alta": "2026-12-11",
+   "specs": {
+    "pantalla": "6,1\"",
+    "traseras": [
+     [
+      "12 MP",
+      "principal"
+     ],
+     [
+      "12 MP",
+      "ultra gran angular"
+     ]
+    ],
+    "frontal": "12 MP",
+    "bateria": "Hasta 20 h",
     "bat_nota": "de video"
    }
   },
@@ -4112,15 +4340,15 @@
   {
    "rubro": "parlantes",
    "sub": "Portátiles",
-   "nombre": "Parlante Bluetooth Soul Pets Oso (marron/Rosa/Verde)",
+   "nombre": "Parlante Bluetooth Soul Pets Oso (rosa/Verde/Marron)",
    "det": "",
    "precio": 41000,
    "tag": null,
    "foto": "fotos/a-063ba2ad5ec49c805d4181f528fb1667.jpg",
-   "id": "parlante-bluetooth-soul-pets-oso-marron-rosa-verde",
+   "id": "parlante-bluetooth-soul-pets-oso-rosa-verde-marron",
    "nuevo": false,
    "tp": "TP00251",
-   "alta": "2026-12-01"
+   "alta": "2026-12-11"
   },
   {
    "rubro": "parlantes",
