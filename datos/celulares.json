@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T09:22:24",
+ "generado": "2026-12-11T09:31:35",
  "origen": "Precios App",
  "productos": [
   {
@@ -199,7 +199,8 @@
    "tag": null,
    "foto": null,
    "ingreso": "2026-11-27 21:11:04",
-   "estado": "ingresando"
+   "estado": "ingresando",
+   "orden": 599000
   },
   {
    "id": "redmi-a5-poco-c71-64-gb",
@@ -283,6 +284,20 @@
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 13",
+   "det": "128 GB · Medianoche · batería 86 %",
+   "precio": null,
+   "tag": "usado",
+   "foto": null,
+   "ingreso": "2026-12-11 11:42:23",
+   "estado": "ingresando",
+   "llega": "2026-12-14",
+   "orden": 699000
+  },
+  {
+   "id": "iphone-13-128-gb-usado-3",
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 13",
    "det": "128 GB · Blanco Estelar · batería 100 % · Batería reemplazada por nosotros",
    "precio": 739000,
    "tag": "usado",
@@ -302,6 +317,34 @@
    "ingreso": "2026-12-09 14:22:29"
   },
   {
+   "id": "iphone-14-128-gb-usado-2",
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 14",
+   "det": "128 GB · Blanco Estelar · batería 100 % · Batería reemplazada por orig",
+   "precio": null,
+   "tag": "usado",
+   "foto": null,
+   "ingreso": "2026-12-11 11:40:29",
+   "estado": "ingresando",
+   "llega": "2026-12-14",
+   "orden": 819000
+  },
+  {
+   "id": "iphone-14-128-gb-usado-3",
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 14",
+   "det": "128 GB · Medianoche · batería 100 % · Batería reemplazada orig",
+   "precio": null,
+   "tag": "usado",
+   "foto": null,
+   "ingreso": "2026-12-11 11:41:11",
+   "estado": "ingresando",
+   "llega": "2026-12-14",
+   "orden": 819000
+  },
+  {
    "id": "iphone-15-128-gb-usado",
    "rubro": "celulares",
    "sub": "Usados",
@@ -312,6 +355,20 @@
    "foto": null,
    "ingreso": "2026-09-15 12:21:56",
    "estado": "vendido"
+  },
+  {
+   "id": "iphone-13-pro-256-gb-usado",
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 13 Pro",
+   "det": "256 GB · Plata · batería 100 % · Batería reemplazada orig",
+   "precio": null,
+   "tag": "usado",
+   "foto": null,
+   "ingreso": "2026-12-11 11:45:40",
+   "estado": "ingresando",
+   "llega": "2026-12-14",
+   "orden": 949000
   },
   {
    "id": "iphone-15-128-gb-usado-2",
@@ -336,18 +393,6 @@
    "ingreso": "2026-10-08 11:23:58"
   },
   {
-   "id": "iphone-15-pro-128-gb-usado",
-   "rubro": "celulares",
-   "sub": "Usados",
-   "nombre": "iPhone 15 Pro",
-   "det": "128 GB · Titanio Azul · batería 86 %",
-   "precio": 1129000,
-   "tag": "usado",
-   "foto": null,
-   "ingreso": "2026-11-27 21:23:49",
-   "estado": "vendido"
-  },
-  {
    "id": "iphone-16-128-gb-usado",
    "rubro": "celulares",
    "sub": "Usados",
@@ -359,7 +404,7 @@
    "ingreso": "2026-09-15 12:24:25"
   },
   {
-   "id": "iphone-15-pro-128-gb-usado-2",
+   "id": "iphone-15-pro-128-gb-usado",
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 15 Pro",
@@ -423,18 +468,6 @@
    "tag": "usado",
    "foto": null,
    "ingreso": "2026-10-19 13:13:52"
-  },
-  {
-   "id": "iphone-16-pro-128-gb-usado-3",
-   "rubro": "celulares",
-   "sub": "Usados",
-   "nombre": "iPhone 16 Pro",
-   "det": "128 GB · Titanio Blanco · batería 92 %",
-   "precio": 1399000,
-   "tag": "usado",
-   "foto": null,
-   "ingreso": "2026-11-27 21:24:59",
-   "estado": "vendido"
   },
   {
    "id": "iphone-16-pro-256-gb-usado",
@@ -513,82 +546,6 @@
    "tag": "usado",
    "foto": null,
    "ingreso": "2026-12-11 11:49:53"
-  },
-  {
-   "id": "iphone-17-pro-max-256-gb-usado-2",
-   "rubro": "celulares",
-   "sub": "Usados",
-   "nombre": "iPhone 17 Pro Max",
-   "det": "256 GB · Naranja Cósmico · batería 99 %",
-   "precio": 2199000,
-   "tag": "usado",
-   "foto": null,
-   "ingreso": "2026-11-27 21:29:28",
-   "estado": "vendido"
-  },
-  {
-   "id": "iphone-17-pro-max-256-gb-usado-3",
-   "rubro": "celulares",
-   "sub": "Usados",
-   "nombre": "iPhone 17 Pro Max",
-   "det": "256 GB · Plata · batería 100 % · 2 meses de uso 56 ciclos",
-   "precio": 2249000,
-   "tag": "usado",
-   "foto": null,
-   "ingreso": "2026-11-26 17:22:57",
-   "estado": "vendido"
-  },
-  {
-   "id": "iphone-13-128-gb-usado-3",
-   "rubro": "celulares",
-   "sub": "Usados",
-   "nombre": "iPhone 13",
-   "det": "128 GB · Medianoche · batería 86 %",
-   "precio": null,
-   "tag": "usado",
-   "foto": null,
-   "ingreso": "2026-12-11 11:42:23",
-   "estado": "ingresando",
-   "llega": "2026-12-14"
-  },
-  {
-   "id": "iphone-13-pro-256-gb-usado",
-   "rubro": "celulares",
-   "sub": "Usados",
-   "nombre": "iPhone 13 Pro",
-   "det": "256 GB · Plata · batería 100 % · Batería reemplazada orig",
-   "precio": null,
-   "tag": "usado",
-   "foto": null,
-   "ingreso": "2026-12-11 11:45:40",
-   "estado": "ingresando",
-   "llega": "2026-12-14"
-  },
-  {
-   "id": "iphone-14-128-gb-usado-2",
-   "rubro": "celulares",
-   "sub": "Usados",
-   "nombre": "iPhone 14",
-   "det": "128 GB · Blanco Estelar · batería 100 % · Batería reemplazada por orig",
-   "precio": null,
-   "tag": "usado",
-   "foto": null,
-   "ingreso": "2026-12-11 11:40:29",
-   "estado": "ingresando",
-   "llega": "2026-12-14"
-  },
-  {
-   "id": "iphone-14-128-gb-usado-3",
-   "rubro": "celulares",
-   "sub": "Usados",
-   "nombre": "iPhone 14",
-   "det": "128 GB · Medianoche · batería 100 % · Batería reemplazada orig",
-   "precio": null,
-   "tag": "usado",
-   "foto": null,
-   "ingreso": "2026-12-11 11:41:11",
-   "estado": "ingresando",
-   "llega": "2026-12-14"
   }
  ]
 }
