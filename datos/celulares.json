@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T08:56:39",
+ "generado": "2026-12-11T09:17:16",
  "origen": "Precios App",
  "productos": [
   {
@@ -52,7 +52,7 @@
    "sub": "iPhone",
    "nombre": "iPhone 18 Pro",
    "det": "256 GB · Nuevo sellado",
-   "precio": 2439000,
+   "precio": 2449000,
    "tag": null,
    "foto": null,
    "ingreso": "2026-10-08 11:27:30"
@@ -63,7 +63,7 @@
    "sub": "iPhone",
    "nombre": "iPhone 18 Pro Max",
    "det": "256 GB · Nuevo sellado",
-   "precio": 2799000,
+   "precio": 2699000,
    "tag": null,
    "foto": null,
    "ingreso": "2026-10-19 12:43:24"
@@ -272,7 +272,7 @@
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 13",
-   "det": "128 GB · Rosa · batería 87 % · Sin caja original",
+   "det": "128 GB · Rosa · batería 87 % · Sin caja",
    "precio": 699000,
    "tag": "usado",
    "foto": null,
@@ -296,7 +296,7 @@
    "sub": "Usados",
    "nombre": "iPhone 14",
    "det": "128 GB · Morado · batería 86 %",
-   "precio": 759000,
+   "precio": 769000,
    "tag": "usado",
    "foto": null,
    "ingreso": "2026-12-09 14:22:29"
@@ -375,7 +375,7 @@
    "sub": "Usados",
    "nombre": "iPhone 16",
    "det": "128 GB · Blanco · batería 92 %",
-   "precio": 1199000,
+   "precio": 1179000,
    "tag": "usado",
    "foto": null,
    "ingreso": "2026-09-15 12:28:51"
@@ -386,7 +386,7 @@
    "sub": "Usados",
    "nombre": "iPhone 16",
    "det": "128 GB · Blanco · batería 91 %",
-   "precio": 1199000,
+   "precio": 1179000,
    "tag": "usado",
    "foto": null,
    "ingreso": "2026-09-15 12:26:48"
@@ -397,7 +397,7 @@
    "sub": "Usados",
    "nombre": "iPhone 16",
    "det": "128 GB · Negro · batería 100 % · 5 meses de uso - aun garantia oficial",
-   "precio": 1289000,
+   "precio": 1249000,
    "tag": "usado",
    "foto": null,
    "ingreso": "2026-11-23 20:05:20"
