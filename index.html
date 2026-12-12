@@ -1212,7 +1212,7 @@ function bloqueCuotas(p) {
     <div class="etq-bot">
       <h2 id="t-cuotas">O en cuotas con tarjeta ${logos(tarjeta)}</h2>
       <div class="planes4" role="radiogroup" aria-labelledby="t-cuotas"><span class="ind" aria-hidden="true"></span>
-        ${PLAZOS.map((n, k) => { const c = cuota(p.precio, n); return `<button class="pl4" type="button" role="radio" aria-checked="false" data-k="${k}" data-n="${n}" data-c="${c}" aria-label="${n} cuotas de ${fmt(c)}, total ${fmt(c * n)}"><em class="nq" aria-hidden="true">${n}<small>×</small></em><b aria-hidden="true">${pesos(c)}</b><span class="tot" aria-hidden="true">Total ${fmt(c * n)}</span></button>`; }).join('')}
+        ${PLAZOS.map((n, k) => { const c = cuota(p.precio, n); return `<button class="pl4" type="button" role="radio" aria-checked="false" data-k="${k}" data-n="${n}" data-c="${c}" aria-label="${n} cuotas de ${fmt(c)}"><em class="nq" aria-hidden="true">${n}<small>×</small></em><b aria-hidden="true">${pesos(c)}</b></button>`; }).join('')}
       </div>
     </div>
   </section>
