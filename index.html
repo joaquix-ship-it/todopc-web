@@ -311,9 +311,159 @@ h1 { margin: 0; font-size: 25px; font-weight: 800; font-stretch: 112%; letter-sp
 .card .pr { margin-top: auto; padding-top: 6px; font-size: 18px; }
 .card .pr.sin { font-size: 13px; }
 
+
+/* Etiqueta de precio: un solo objeto centrado. Arriba el contado (azul, calco verde, cifra blanca que corre);
+   troquel; abajo los tres planes con tarjeta. Tasas: datos/valores.json (Precios App). */
+.ps { font-size: .58em; font-weight: 800; vertical-align: .46em; margin-right: 2px; letter-spacing: 0; }
+.nq { font-style: normal; font-weight: 900; font-stretch: 62%; line-height: .9; letter-spacing: -.02em; font-variant-numeric: lining-nums tabular-nums; background: linear-gradient(180deg, #2A86CC 0%, #00508A 52%, #0A3D6B 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.nq small { font-size: .5em; font-weight: 900; font-stretch: 100%; margin-left: 1px; background: none; -webkit-text-fill-color: #5E9A36; color: #5E9A36; vertical-align: .55em; }
+/* Lista y grilla */
+.pr .ctd { display: inline-block; font-style: normal; font-size: 11.5px; font-weight: 800; letter-spacing: .01em; color: #23560F; background: #D3EBBE; border-radius: 6px; padding: 2px 6px 1px; margin-left: 7px; vertical-align: .2em; }
+.item .pr { white-space: normal; display: flex; flex-wrap: wrap; align-items: center; column-gap: 7px; row-gap: 3px; }
+.item .pr .ctd { margin-left: 0; }
+.card .pr .ctd { margin: 3px 0 0; display: table; }
+.item .bd, .card .bd { container-type: inline-size; }
+.cuo-w { margin-top: 8px; max-width: 280px; }
+.cuo-w .cap { display: block; font-size: 11.5px; font-weight: 700; color: var(--muted); margin: 0 0 4px 2px; }
+.cuo { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); background: #EEF4FA; border-radius: 12px; padding: 6px 0 5px; font-variant-numeric: tabular-nums; }
+.cuo > span { display: flex; flex-direction: column; align-items: center; gap: 1px; padding: 0 4px; border-left: 1px solid #D4E1EE; }
+.cuo > span:first-child { border-left: 0; }
+.cuo .nq { font-size: 20px; }
+.cuo b { font-size: 12.5px; font-weight: 800; color: var(--ink); white-space: nowrap; letter-spacing: -.015em; }
+@container (max-width: 230px) { .cuo b { font-size: 11.5px; } .cuo .nq { font-size: 18px; } }
+@container (max-width: 170px) {
+  .cuo { grid-template-columns: 1fr; padding: 5px 8px; row-gap: 2px; }
+  .cuo > span { flex-direction: row; justify-content: space-between; align-items: baseline; border-left: 0; padding: 0; }
+  .cuo .nq { font-size: 17px; }
+}
+/* Ficha: etiqueta */
+@media (max-width: 899px) {
+  .ficha { gap: 12px; }
+  .ficha .fgrid { display: grid; grid-template-columns: 132px minmax(0, 1fr); column-gap: 12px; row-gap: 10px; align-items: center; }
+  .ficha { gap: 6px !important; }
+  .ficha .crumb { height: 30px !important; font-size: 13.5px !important; padding: 0 12px 0 6px; }
+  .ficha .fcol1 { grid-column: 1; grid-row: 1; }
+  .ficha .fcol2 { display: contents; }
+  .ficha .fcol2 > * { grid-column: 1 / -1; }
+  .ficha .fcol2 > .rh { grid-column: 2; grid-row: 1; }
+  .ficha .fgrid .foto { position: relative; width: 132px; height: 130px; max-height: none; padding: 0 0 9px; border-radius: 0; background: none; aspect-ratio: auto; }
+  .ficha .fgrid .foto::after { content: ""; position: absolute; left: 18%; right: 18%; bottom: 1px; height: 11px; border-radius: 50%; background: radial-gradient(closest-side, rgba(19, 35, 58, .2), transparent); }
+  .ficha .fgrid, .ficha .fcol2 { gap: 12px; }
+  .ficha h1 { font-size: 24px; line-height: 1; }
+  .ficha .crumb { height: 34px; font-size: 14px; }
+}
+.etq { --pp: var(--paper); position: relative; border-radius: 22px; background: var(--card); box-shadow: 0 1px 0 rgba(19, 35, 58, .04), 0 12px 28px -18px rgba(0, 50, 100, .45); text-align: center; isolation: isolate; }
+.etq-top { position: relative; overflow: hidden; border-radius: 22px 22px 0 0; padding: 14px 16px 12px; color: #FFFFFF; background: radial-gradient(120% 90% at 50% 0%, #0D6BB3 0%, #00508A 48%, #083B66 100%); }
+.etq-top::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(-45deg, rgba(255, 255, 255, .045) 0 2px, transparent 2px 9px); pointer-events: none; }
+.etq-top::after { content: ""; position: absolute; top: -40%; bottom: -40%; width: 38%; left: -60%; background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .22) 45%, rgba(255, 255, 255, .05) 60%, transparent); transform: skewX(-12deg); animation: brillo 1.5s .35s cubic-bezier(.3, .7, .2, 1) 1 both; pointer-events: none; }
+@keyframes brillo { from { left: -60%; } to { left: 130%; } }
+.calco { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 7px; padding: 5px 14px 5px 10px; border-radius: 999px; background: #8CC75A; background: linear-gradient(180deg, #A6DB70, #7ABB4C); color: #12341A; font-size: 15px; font-weight: 800; letter-spacing: .01em; box-shadow: 0 0 0 2.5px #FFFFFF, 0 0 22px 2px rgba(154, 210, 102, .45), 0 6px 12px -4px rgba(0, 0, 0, .45); transform: rotate(-3deg); animation: calco .5s .15s cubic-bezier(.2, 1.6, .4, 1) both; }
+.calco svg { flex-shrink: 0; }
+@keyframes calco { from { transform: rotate(-12deg) scale(.6); opacity: 0; } to { transform: rotate(-3deg) scale(1); opacity: 1; } }
+.etq-precio { position: relative; z-index: 1; display: block; margin-top: 9px; font-size: clamp(46px, 14vw, 60px); font-weight: 900; font-stretch: 84%; line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; text-shadow: 0 2px 0 rgba(0, 0, 0, .2), 0 0 26px rgba(255, 255, 255, .28); }
+.etq-sub { position: relative; z-index: 1; display: block; margin-top: 5px; font-size: 13.5px; font-weight: 700; color: rgba(255, 255, 255, .92); }
+.troquel { position: relative; height: 0; border-top: 2px dotted #C8D5E3; margin: 0 18px; }
+.troquel::before, .troquel::after { content: ""; position: absolute; top: -12px; width: 22px; height: 22px; border-radius: 50%; background: var(--pp); }
+.troquel::before { left: -30px; } .troquel::after { right: -30px; }
+.etq-bot { padding: 10px 10px 8px; }
+.etq-bot h2 { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 0 0 4px; font-size: 14px; font-weight: 800; color: var(--ink); }
+.etq-bot h2 img { height: 13px; width: auto; mix-blend-mode: multiply; }
+.planes4 { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.planes4 .ind { position: absolute; top: 0; bottom: 0; left: 0; width: calc(100% / 3); border-radius: 14px; background: #EEF7E6; box-shadow: 0 0 0 1.5px #7ABB4C inset; opacity: 0; transform: translateX(calc(var(--k, 0) * 100%)); transition: transform .38s cubic-bezier(.3, .7, .15, 1), opacity .2s; }
+.planes4[data-sel] .ind { opacity: 1; }
+.pl4 { position: relative; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 7px 4px 7px; border: 0; background: none; font: inherit; color: var(--ink); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.pl4 + .pl4::before { content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; width: 1px; background: var(--line); }
+.planes4[data-sel] .pl4::before { opacity: 0; }
+.pl4:focus-visible { outline: 3px solid rgba(0, 80, 138, .35); outline-offset: -2px; border-radius: 14px; }
+.pl4 .nq { font-size: 38px; }
+.pl4[aria-checked="true"] .nq { background-image: linear-gradient(180deg, #9AD266 0%, #5E9A36 60%, #3F7222 100%); }
+.pl4 .q { font-size: 11px; font-weight: 700; color: var(--muted); margin-top: -2px; }
+.pl4 b { font-size: 17px; font-weight: 850; letter-spacing: -.02em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.pl4 .tot { font-size: 10.5px; font-weight: 600; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.etq-logos { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 10px; font-size: 11.5px; font-weight: 600; color: var(--muted); }
+.etq-logos img { height: 14px; width: auto; mix-blend-mode: multiply; }
+.etq-otras { background: var(--card); border-radius: 20px; padding: 14px 12px 12px; text-align: center; box-shadow: 0 1px 0 rgba(19, 35, 58, .04); }
+.etq-otras h3 { margin: 0; font-size: 15px; font-weight: 800; color: var(--ink); }
+.etq-otras p { margin: 2px 0 10px; font-size: 12.5px; font-weight: 600; color: var(--muted); }
+.fin { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.fin a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; min-height: 92px; padding: 14px 10px 10px; border-radius: 16px; background: var(--paper); border: 1.5px solid var(--line); text-decoration: none; transition: border-color .2s, transform .2s, box-shadow .2s; }
+.fin a:hover { border-color: #B9C7D8; box-shadow: 0 8px 18px -12px rgba(0, 50, 100, .5); transform: translateY(-1px); }
+.fin a:active { transform: scale(.98); }
+.fin a:focus-visible { outline: 3px solid rgba(0, 80, 138, .35); outline-offset: 2px; }
+.fin img { height: 40px; max-width: 100%; width: auto; object-fit: contain; mix-blend-mode: multiply; }
+.fin span { display: inline-flex; align-items: center; gap: 5px; font-size: 12.5px; font-weight: 800; color: var(--green); }
+@media (min-width: 900px) { .fin img { height: 46px; } .fin a { min-height: 104px; } }
+@media (min-width: 900px) { .etq-top { padding: 22px 20px 18px; } .etq-precio { font-size: 70px !important; } .etq-bot h2 img { height: 15px; } .etq-precio { font-size: 64px; } .pl4 .nq { font-size: 50px; } .pl4 b { font-size: 20px; } .etq-bot { padding: 16px 16px 14px; } }
+@media (max-width: 360px) { .pl4 .nq { font-size: 34px; } .pl4 b { font-size: 15px; } }
+/* Barra de abajo con plan elegido */
+.buy .mini .mplan { display: flex; align-items: flex-end; gap: 6px; }
+.buy .mini .mplan, .buy .mini .mplan span { overflow: visible; text-overflow: clip; }
+.buy .mini .mplan .nq { font-size: 25px; background-image: linear-gradient(180deg, #9AD266 0%, #5E9A36 60%, #3F7222 100%); }
+.buy .mini .mplan > span { display: flex; flex-direction: column; font-size: 11px; font-weight: 700; color: var(--muted); line-height: 1.1; }
+.buy .mini .mplan > span b { font-size: 15px; color: var(--navy); font-weight: 850; white-space: nowrap; letter-spacing: -.02em; }
+@media (prefers-reduced-motion: reduce) { .etq-top::after, .calco { animation: none; } .planes4 .ind { transition: none; } }
+.rg-mini { margin-top: 7px; }
+.rg-cab { display: inline-flex; align-items: center; gap: 5px; padding: 2px 9px 2px 5px; border-radius: 999px; background: linear-gradient(180deg, #A6DB70, #7ABB4C); color: #12341A; font-size: 11.5px; font-weight: 850; box-shadow: 0 0 0 2px #FFFFFF, 0 4px 10px -4px rgba(63, 114, 34, .6); transform: rotate(-2deg); }
+.rg-cab svg { width: 14px; height: 14px; color: #12341A; transform-origin: 50% 80%; animation: paquete 3.6s 1s ease-in-out infinite; }
+@keyframes paquete { 0%, 14%, 100% { transform: none; } 3% { transform: rotate(-16deg) scale(1.15); } 6% { transform: rotate(13deg) scale(1.15); } 9% { transform: rotate(-9deg) scale(1.08); } 12% { transform: rotate(5deg); } }
+.rg-fichas { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+.rg-fichas > span { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-width: 50px; padding: 4px 6px 3px; border-radius: 10px; background: linear-gradient(180deg, #FFFFFF 0%, #E6F4D8 100%); box-shadow: 0 0 0 1.5px #A9D686 inset, 0 4px 8px -5px rgba(63, 114, 34, .6); animation: ficha .45s cubic-bezier(.2, 1.5, .4, 1) both; }
+.rg-fichas > span:nth-child(2) { animation-delay: .12s; } .rg-fichas > span:nth-child(3) { animation-delay: .24s; } .rg-fichas > span:nth-child(4) { animation-delay: .36s; } .rg-fichas > span:nth-child(5) { animation-delay: .48s; }
+@keyframes ficha { from { opacity: 0; transform: translateY(6px) scale(.7); } to { opacity: 1; transform: none; } }
+.rg-fichas svg { width: 19px; height: 19px; color: var(--navy); }
+.rg-fichas i { font-style: normal; font-size: 10px; font-weight: 800; color: var(--ink); line-height: 1.1; }
+.rg-mini.u .rg-fichas { gap: 5px; margin-top: 6px; }
+.rg-mini.u .rg-fichas > span { flex-direction: row; gap: 4px; min-width: 0; padding: 4px 9px 4px 6px; border-radius: 999px; }
+.rg-mini.u .rg-fichas svg { width: 14px; height: 14px; }
+.rg-mini.u .rg-fichas i { font-size: 11px; }
+@media (min-width: 900px) { .rg-mini { margin-top: 12px; } .rg-cab { font-size: 14px; } .rg-fichas { gap: 8px; } .rg-fichas > span { min-width: 80px; padding: 9px 10px 7px; } .rg-fichas svg { width: 28px; height: 28px; } .rg-fichas i { font-size: 12.5px; } }
+@media (prefers-reduced-motion: reduce) { .rg-cab svg, .rg-fichas > span { animation: none; } }
+@media (max-width: 899px) {
+  .ficha .rh { position: relative; }
+  .ficha .rh #share { position: absolute; top: -4px; right: 0; width: 40px; height: 40px; }
+  .ficha .rh .datos { width: 100%; }
+  .ficha .rh .datos > h1, .ficha .rh .datos > .dt { padding-right: 46px; }
+  .rg-mini.u .rg-fichas { gap: 4px; }
+  .rg-mini.u .rg-fichas > span { padding: 2px 7px 2px 4px; }
+  .rg-mini.u .rg-fichas i { font-size: 10px; }
+}
+/* Lista: foto más grande para acompañar la altura de la fila */
+.list .item .ph { width: 104px; height: 104px; }
+.list .item { gap: 12px; }
+/* Celular: ficha compacta, todo en una pantalla sin perder el protagonismo del contado */
+@media (max-width: 899px) {
+  .ficha .fgrid h1 { font-size: 21px; line-height: 1.05; }
+  .ficha .fgrid .dt { font-size: 13px; }
+  .ficha .fgrid { grid-template-columns: 112px minmax(0, 1fr) !important; row-gap: 8px !important; }
+  .ficha .fgrid .foto { width: 112px !important; height: 108px !important; padding-bottom: 8px !important; }
+  .ficha .etq-top { padding: 10px 14px 9px; }
+  .ficha .calco { font-size: 13px; padding: 3px 11px 3px 8px; gap: 5px; }
+  .ficha .etq-precio { margin-top: 6px; font-size: clamp(38px, 11.2vw, 46px); }
+  .ficha .etq-sub { margin-top: 3px; font-size: 12.5px; }
+  .ficha .troquel::before, .ficha .troquel::after { top: -9px; width: 18px; height: 18px; }
+  .ficha .troquel::before { left: -27px; } .ficha .troquel::after { right: -27px; }
+  .ficha .etq-bot { padding: 7px 8px 6px; }
+  .ficha .etq-bot h2 { font-size: 13px; margin-bottom: 2px; }
+  .ficha .etq-bot h2 img { height: 11px; }
+  .ficha .pl4 { padding: 4px 4px 5px; gap: 1px; }
+  .ficha .pl4 .nq { font-size: 29px; }
+  .ficha .pl4 b { font-size: 15px; }
+  .ficha .pl4 .tot { font-size: 10px; }
+  .ficha .pl4 + .pl4::before { top: 10px; bottom: 10px; }
+  .ficha .etq-otras { padding: 9px 10px 10px; border-radius: 18px; }
+  .ficha .etq-otras h3 { font-size: 13.5px; }
+  .ficha .etq-otras p { display: none; }
+  .ficha .etq-otras h3 { margin-bottom: 7px; }
+  .ficha .fin { gap: 8px; }
+  .ficha .fin a { min-height: 0; padding: 8px 8px 7px; gap: 5px; border-radius: 14px; }
+  .ficha .fin img { height: 30px; }
+  .ficha .fin span { font-size: 11.5px; }
+  .ficha .fin span svg { width: 14px; height: 14px; }
+}
+
 /* Ficha */
 .ficha { display: flex; flex-direction: column; gap: 16px; }
-.ficha .foto { background: var(--card); border-radius: 22px; aspect-ratio: 1 / 1; max-width: 100%; max-height: 46vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
+.ficha .foto { margin-inline: auto; background: var(--card); border-radius: 22px; aspect-ratio: 1 / 1; max-width: 100%; max-height: 46vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
 .ficha .foto img { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; }
 .ficha .datos { display: flex; flex-direction: column; gap: 4px; }
 .ficha h1 { font-size: 27px; font-weight: 800; font-stretch: 112%; letter-spacing: -0.5px; line-height: 1.05; }
@@ -591,7 +741,25 @@ const llegaTxt = (p, sin) => {
   if (dias === 1) return 'Llega mañana';
   return dias < 7 ? `Llega el ${DIAS_W[d.getDay()]} ${d.getDate()}` : `Llega el ${d.getDate()}/${d.getMonth() + 1}`;
 };
-const precio = p => EST_TXT[p.estado] && fmt(p.precio) ? `<span class="pr tachado">${fmt(p.precio)}</span>` : fmt(p.precio) ? `${ingresa(p) ? `<span class="llega">${llegaTxt(p, 'Ingresa pronto')}</span>` : ''}<span class="pr">${fmt(p.precio)}</span>` : `<span class="pr sin">${ingresa(p) ? llegaTxt(p, 'Ingresa pronto') : 'Consultar precio'}</span>`;
+const precio = p => EST_TXT[p.estado] && fmt(p.precio) ? `<span class="pr tachado">${fmt(p.precio)}</span>` : fmt(p.precio) ? `${ingresa(p) ? `<span class="llega">${llegaTxt(p, 'Ingresa pronto')}</span>` : ''}<span class="pr">${fmt(p.precio)}${conCuotas(p) ? '<i class="ctd">contado</i>' : ''}</span>${cuotasLinea(p)}` : `<span class="pr sin">${ingresa(p) ? llegaTxt(p, 'Ingresa pronto') : 'Consultar precio'}</span>`;
+
+// Cuotas con tarjeta (Visa, Mastercard): recargo total por plazo de datos/valores.json (Precios App).
+let TASAS = null;
+const PLAZOS = [3, 6, 12];
+const conCuotas = p => !!TASAS && p.precio > 0 && !EST_TXT[p.estado];
+const cuota = (precio, n) => { const r = TASAS.redondeo; return Math.ceil(Number((precio * (100 + TASAS.tarjeta[n]) / (100 * n * r)).toFixed(6))) * r; };
+const pesos = n => `<span class="ps">$</span>${n.toLocaleString('es-AR')}`;
+const cuotasLinea = p => {
+  if (!conCuotas(p)) return '';
+  const cs = PLAZOS.map(n => [n, cuota(p.precio, n)]);
+  return `<div class="cuo-w" role="img" aria-label="Con tarjeta: ${cs.map(([n, c]) => `${n} cuotas de ${fmt(c)}`).join(', ')}"><span class="cap" aria-hidden="true">o con tarjeta, en cuotas de</span><div class="cuo" aria-hidden="true">${cs.map(([n, c]) => `<span><em class="nq">${n}<small>×</small></em><b>${pesos(c)}</b></span>`).join('')}</div></div>`;
+};
+function leerTasas(d) {
+  const t = d && d.tarjeta;
+  if (!t || !PLAZOS.every(n => Number.isFinite(+t[n]) && +t[n] >= 0 && +t[n] <= 300)) return null;
+  const r = +d.redondeo_cuota;
+  return { tarjeta: Object.fromEntries(PLAZOS.map(n => [n, +t[n]])), redondeo: Number.isFinite(r) && r >= 1 ? r : 100 };
+}
 const badge = p => BADGE[p.tag] ? `<span class="badge ${p.tag}">${BADGE[p.tag]}</span>` : '';
 const itemLista = p => `<a class="item${EST_TXT[p.estado] ? ' con-estado' : ''}" href="#p-${p.id}"><div class="ph">${foto(p, 30)}${estadoFoto(p)}</div><div class="bd">${badge(p)}<span class="nm">${esc(p.nombre)}</span>${p.det ? `<span class="dt">${esc(p.det)}</span>` : ''}${precio(p)}</div><span class="chev">${ico('chev', 18, 2.4)}</span></a>`;
 const itemGrilla = p => `<a class="card${EST_TXT[p.estado] ? ' con-estado' : ''}" href="#p-${p.id}"><div class="ph">${foto(p, 34)}${estadoFoto(p)}</div><div class="bd">${badge(p)}<span class="nm">${esc(p.nombre)}</span>${p.det ? `<span class="dt">${esc(p.det)}</span>` : ''}${precio(p)}</div></a>`;
@@ -1028,6 +1196,40 @@ function fichaSpecs(f, det) {
     </div></div>` : ''}
   </section>`;
 }
+
+const ICO_OK = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+function bloqueCuotas(p) {
+  const logos = f => LOGOS.filter(f).map(l => `<img src="${l.src}" alt="${l.alt}">`).join('');
+  const tarjeta = l => /visa|master/i.test(l.alt);
+  if (!conCuotas(p)) return `<div class="pagos"><b>También en 3, 6 y 12 cuotas</b><div class="logos">${logos(() => true)}</div></div>`;
+  return `<section class="etq" aria-label="Precio">
+    <div class="etq-top">
+      <span class="calco">${ICO_OK}Precio de contado</span>
+      <span class="etq-precio" data-precio="${p.precio}">${fmt(p.precio)}</span>
+      <span class="etq-sub">En efectivo o transferencia</span>
+    </div>
+    <div class="troquel" aria-hidden="true"></div>
+    <div class="etq-bot">
+      <h2 id="t-cuotas">O en cuotas con tarjeta ${logos(tarjeta)}</h2>
+      <div class="planes4" role="radiogroup" aria-labelledby="t-cuotas"><span class="ind" aria-hidden="true"></span>
+        ${PLAZOS.map((n, k) => { const c = cuota(p.precio, n); return `<button class="pl4" type="button" role="radio" aria-checked="false" data-k="${k}" data-n="${n}" data-c="${c}" aria-label="${n} cuotas de ${fmt(c)}, total ${fmt(c * n)}"><em class="nq" aria-hidden="true">${n}<small>×</small></em><b aria-hidden="true">${pesos(c)}</b><span class="tot" aria-hidden="true">Total ${fmt(c * n)}</span></button>`; }).join('')}
+      </div>
+    </div>
+  </section>
+  ${LOGOS.some(l => !tarjeta(l)) && (p.rubro === 'celulares' || p.sub === 'Notebooks') ? `<section class="etq-otras" aria-labelledby="t-fin"><h3 id="t-fin">También financiamos con</h3><p>Cada una con sus propias condiciones. Tocá y te asesoramos.</p><div class="fin">${LOGOS.filter(l => !tarjeta(l)).map(l => `<a href="${wa(`Hola TODO PC! Me interesa ${p.nombre}${p.det ? ' (' + p.det + ')' : ''}. ¿Cómo sería con ${l.alt.replace(/^celucuotas$/i, 'CeluCuotas')}? ${linkProd(p)}`)}" target="_blank" rel="noopener" aria-label="Consultar ${esc(p.nombre)} con ${l.alt.replace(/^celucuotas$/i, 'CeluCuotas')} por WhatsApp"><img src="${l.src}" alt=""><span>${ICO_WA}Consultar</span></a>`).join('')}</div></section>` : ''}`;
+}
+function regaloChico(sub) {
+  const usado = sub === 'Usados';
+  const items = usado ? [['caja', 'Caja'], ['cargador', 'Cargador'], ['vidrio', 'Vidrio'], ['funda', 'Funda'], ['garantia', 'Garantía']] : [['cargador', 'Cargador'], ['vidrio', 'Vidrio'], ['funda', 'Funda']];
+  return `<div class="rg-mini${usado ? ' u' : ''}" role="group" aria-label="${usado ? 'Viene con' : 'De regalo'}: ${items.map(i => i[1]).join(', ')}"><span class="rg-cab">${ICO_REGALO}${usado ? 'Viene con' : 'De regalo'}</span><span class="rg-fichas" aria-hidden="true">${items.map(([k, t]) => `<span>${icoAcc(k)}<i>${t}</i></span>`).join('')}</span></div>`;
+}
+function contar(el) {
+  const fin = +el.dataset.precio;
+  if (!fin || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const t0 = performance.now(), dur = 750;
+  const paso = t => { const x = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - x, 3); el.textContent = fmt(Math.round(fin * e / 1000) * 1000); if (x < 1) requestAnimationFrame(paso); else el.textContent = fmt(fin); };
+  requestAnimationFrame(paso);
+}
 function vFicha(p) {
   const r = RUBRO[p.rubro];
   const otros = ordenar(DATA.productos.filter(x => x.rubro === p.rubro && x.id !== p.id && (x.sub === p.sub || !p.sub))).slice(0, 4);
@@ -1040,12 +1242,12 @@ function vFicha(p) {
       <div class="fgrid"><div class="fcol1"><div class="foto${EST_TXT[p.estado] ? ' con-estado' : ''}">${p.foto ? `<img src="${p.foto}" alt="${esc(p.nombre)}">` : `<div class="ph-vacio" style="width:50%;height:50%">${ico(p.rubro, 56, 1.5)}</div>`}${estadoFoto(p)}</div></div>
       <div class="fcol2">
       <div class="rh">
-        <div class="datos">${badge(p)}<h1>${esc(p.nombre)}</h1>${p.det ? `<span class="dt">${esc(p.det)}</span>` : ''}
-          ${est ? `${pr ? `<span class="pr tachado">${pr}</span>` : ''}<div class="est-aviso ${p.estado}">${p.estado === 'vendido' ? 'Este equipo ya se vendió. Escribinos y te ofrecemos uno similar.' : 'Agotado por ahora. Escribinos y te avisamos cuando vuelva.'}</div>` : pr ? `${ingresa(p) ? `<span class="llega">${llegaTxt(p, 'Ingresa muy pronto')}</span>` : ''}<span class="pr">${pr}</span><span class="cq">Contado / transferencia</span><span class="como">Te confirmamos stock por WhatsApp.</span>` : `<span class="pr sin" style="font-size:18px">${ingresa(p) ? llegaTxt(p, 'Ingresa muy pronto') : 'Consultá el precio'}</span>`}</div>
+        <div class="datos">${badge(p)}<h1>${esc(p.nombre)}</h1>${p.det ? `<span class="dt">${esc(p.det)}</span>` : ''}${p.rubro === 'celulares' && !est && conCuotas(p) ? regaloChico(p.sub) : ''}
+          ${est ? `${pr ? `<span class="pr tachado">${pr}</span>` : ''}<div class="est-aviso ${p.estado}">${p.estado === 'vendido' ? 'Este equipo ya se vendió. Escribinos y te ofrecemos uno similar.' : 'Agotado por ahora. Escribinos y te avisamos cuando vuelva.'}</div>` : pr ? `${ingresa(p) ? `<span class="llega">${llegaTxt(p, 'Ingresa muy pronto')}</span>` : ''}${conCuotas(p) ? '' : `<span class="pr">${pr}</span><span class="cq">Contado / transferencia</span><span class="como">Te confirmamos stock por WhatsApp.</span>`}` : `<span class="pr sin" style="font-size:18px">${ingresa(p) ? llegaTxt(p, 'Ingresa muy pronto') : 'Consultá el precio'}</span>`}</div>
         <button class="icon-btn" type="button" id="share" aria-label="Copiar link de este producto">${ico('share', 20)}</button>
       </div>
-      ${p.rubro === 'celulares' && !est ? promoCel(p.sub) : ''}
-      ${pr && !est ? `<div class="pagos"><b>También en 3, 6 y 12 cuotas</b><div class="logos">${LOGOS.map(l => `<img src="${l.src}" alt="${l.alt}">`).join('')}</div></div>` : ''}
+      ${pr && !est ? bloqueCuotas(p) : ''}
+      ${p.rubro === 'celulares' && !est && !conCuotas(p) ? promoCel(p.sub) : ''}
       <a class="cta cta-in" href="${wa(msg)}" target="_blank" rel="noopener">${ICO_WA}${ctaTxt}</a>
       ${p.specs ? fichaSpecs(p.specs, p.det) : ''}
       </div></div>
@@ -1056,6 +1258,19 @@ function vFicha(p) {
       <a class="cta" href="${wa(msg)}" target="_blank" rel="noopener">${ICO_WA}${ctaTxt}</a>
     </div></div>`;
   $('share').onclick = () => copiar(linkProd(p), 'Link del producto copiado');
+  const ep = vista.querySelector('.etq-precio'); if (ep) contar(ep);
+  const grupo = vista.querySelector('.planes4'), planes = [...vista.querySelectorAll('.pl4')];
+  if (!planes.length) return;
+  const ctas = [...vista.querySelectorAll('.cta')], mini = vista.querySelector('.buy .mini b');
+  planes.forEach(b => b.onclick = () => {
+    const sel = b.getAttribute('aria-checked') !== 'true';
+    planes.forEach(x => x.setAttribute('aria-checked', String(sel && x === b)));
+    if (sel) { grupo.dataset.sel = ''; grupo.style.setProperty('--k', b.dataset.k); } else delete grupo.dataset.sel;
+    const n = +b.dataset.n, c = +b.dataset.c;
+    const m = sel ? `${msg.replace(/ https?:\/\/\S+$/, '')} Lo pagaría en ${n} cuotas de ${fmt(c)} con tarjeta. ${linkProd(p)}` : msg;
+    ctas.forEach(a => a.href = wa(m));
+    if (mini) mini.innerHTML = sel ? `<span class="mplan"><em class="nq">${n}<small>×</small></em><span>cuotas de<b>${fmt(c)}</b></span></span>` : pr;
+  });
 }
 
 function copiar(t, m) { try { navigator.clipboard.writeText(t).then(() => toast(m)).catch(() => toast(t)); } catch (e) { toast(t); } }
@@ -1124,6 +1339,10 @@ function mezclarCelulares(pub) {
   (DATA.marcas || []).forEach(m => { m.n = nuevos.filter(p => p.sub === m.sub).length; });
   return true;
 }
+fetch('datos/valores.json', { cache: 'no-cache' })
+  .then(r => r.ok ? r.json() : null)
+  .then(d => { TASAS = leerTasas(d); if (TASAS && !buscar.value) router(); })
+  .catch(() => {});
 fetch('datos/celulares.json', { cache: 'no-cache' })
   .then(r => r.ok ? r.json() : null)
   .then(d => { if (mezclarCelulares(d) && !buscar.value) router(); })
