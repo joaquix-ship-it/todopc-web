@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "productos": [
   {
    "rubro": "celulares",
@@ -352,30 +352,6 @@
   {
    "rubro": "celulares",
    "sub": "Motorola",
-   "nombre": "Moto E15",
-   "det": "64 GB",
-   "precio": 239000,
-   "tag": null,
-   "foto": "fotos/cel-moto-e15-64-gb.jpg",
-   "id": "moto-e15-64-gb",
-   "nuevo": false,
-   "alta": "2026-11-01",
-   "specs": {
-    "pantalla": "6,67\"",
-    "traseras": [
-     [
-      "32 MP",
-      "principal"
-     ]
-    ],
-    "frontal": "8 MP",
-    "bateria": "5.200",
-    "bat_nota": "mAh"
-   }
-  },
-  {
-   "rubro": "celulares",
-   "sub": "Motorola",
    "nombre": "Moto G06",
    "det": "64 GB",
    "precio": 259000,
@@ -487,8 +463,6 @@
    "foto": "fotos/cel-moto-g86-256-gb.jpg",
    "id": "moto-g86-256-gb",
    "nuevo": false,
-   "estado": "ingresando",
-   "orden": 599000,
    "alta": "2026-11-28"
   },
   {
@@ -625,9 +599,6 @@
    "foto": "fotos/cel-iphone-13-128-gb-usado-2.jpg",
    "id": "iphone-13-128-gb-usado-2",
    "nuevo": true,
-   "estado": "ingresando",
-   "llega": "2026-12-14",
-   "orden": 699000,
    "alta": "2026-12-10",
    "specs": {
     "pantalla": "6,1\"",
@@ -656,7 +627,6 @@
    "foto": "fotos/cel-iphone-13-128-gb-usado-3.jpg",
    "id": "iphone-13-128-gb-usado-3",
    "nuevo": true,
-   "estado": "vendido",
    "alta": "2026-12-11",
    "specs": {
     "pantalla": "6,1\"",
@@ -713,9 +683,6 @@
    "foto": "fotos/cel-iphone-14-128-gb-usado-2.jpg",
    "id": "iphone-14-128-gb-usado-2",
    "nuevo": true,
-   "estado": "ingresando",
-   "llega": "2026-12-14",
-   "orden": 819000,
    "alta": "2026-12-11",
    "specs": {
     "pantalla": "6,1\"",
@@ -744,9 +711,6 @@
    "foto": "fotos/cel-iphone-14-128-gb-usado-3.jpg",
    "id": "iphone-14-128-gb-usado-3",
    "nuevo": true,
-   "estado": "ingresando",
-   "llega": "2026-12-14",
-   "orden": 819000,
    "alta": "2026-12-11",
    "specs": {
     "pantalla": "6,1\"",
@@ -775,7 +739,6 @@
    "foto": "fotos/cel-iphone-15-128-gb-usado.jpg",
    "id": "iphone-15-128-gb-usado",
    "nuevo": false,
-   "estado": "vendido",
    "alta": "2026-11-01",
    "specs": {
     "pantalla": "6,1\"",
@@ -804,9 +767,6 @@
    "foto": "fotos/cel-iphone-13-pro-256-gb-usado.jpg",
    "id": "iphone-13-pro-256-gb-usado",
    "nuevo": true,
-   "estado": "ingresando",
-   "llega": "2026-12-14",
-   "orden": 949000,
    "alta": "2026-12-11"
   },
   {
@@ -875,7 +835,6 @@
    "foto": "fotos/cel-iphone-15-pro-128-gb-usado.jpg",
    "id": "iphone-15-pro-128-gb-usado",
    "nuevo": false,
-   "estado": "vendido",
    "alta": "2026-11-28",
    "specs": {
     "pantalla": "6,1\"",
@@ -1116,7 +1075,6 @@
    "foto": "fotos/cel-iphone-16-pro-128-gb-usado-3.jpg",
    "id": "iphone-16-pro-128-gb-usado-3",
    "nuevo": false,
-   "estado": "vendido",
    "alta": "2026-12-14",
    "specs": {
     "pantalla": "6,3\"",
@@ -1209,7 +1167,6 @@
    "foto": "fotos/cel-iphone-16-pro-max-256-gb-usado.jpg",
    "id": "iphone-16-pro-max-256-gb-usado",
    "nuevo": false,
-   "estado": "vendido",
    "alta": "2026-11-21"
   },
   {
@@ -1350,7 +1307,6 @@
    "foto": "fotos/cel-iphone-17-pro-max-256-gb-usado-2.jpg",
    "id": "iphone-17-pro-max-256-gb-usado-2",
    "nuevo": false,
-   "estado": "vendido",
    "alta": "2026-12-14",
    "specs": {
     "pantalla": "6,9\"",
@@ -1383,7 +1339,6 @@
    "foto": "fotos/cel-iphone-17-pro-max-256-gb-usado-3.jpg",
    "id": "iphone-17-pro-max-256-gb-usado-3",
    "nuevo": false,
-   "estado": "vendido",
    "alta": "2026-12-14",
    "specs": {
     "pantalla": "6,9\"",
@@ -4349,15 +4304,15 @@
   {
    "rubro": "parlantes",
    "sub": "Portátiles",
-   "nombre": "Parlante Bluetooth Soul Pets Oso (rosa/Verde/Marron)",
+   "nombre": "Parlante Bluetooth Soul Pets Oso (marron/Rosa/Verde)",
    "det": "",
    "precio": 41000,
    "tag": null,
    "foto": "fotos/a-063ba2ad5ec49c805d4181f528fb1667.jpg",
-   "id": "parlante-bluetooth-soul-pets-oso-rosa-verde-marron",
+   "id": "parlante-bluetooth-soul-pets-oso-marron-rosa-verde",
    "nuevo": false,
    "tp": "TP00251",
-   "alta": "2026-12-11"
+   "alta": "2026-12-15"
   },
   {
    "rubro": "parlantes",

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T09:19:24",
+ "generado": "2026-12-15T11:13:14",
  "origen": "Precios App",
  "productos": [
   {
@@ -135,17 +135,6 @@
    "ingreso": "2026-11-18 11:24:41"
   },
   {
-   "id": "moto-e15-64-gb",
-   "rubro": "celulares",
-   "sub": "Motorola",
-   "nombre": "Moto E15",
-   "det": "64 GB",
-   "precio": 239000,
-   "tag": null,
-   "foto": null,
-   "ingreso": "2026-07-10 21:30:48"
-  },
-  {
    "id": "moto-g06-64-gb",
    "rubro": "celulares",
    "sub": "Motorola",
@@ -198,9 +187,7 @@
    "precio": 599000,
    "tag": null,
    "foto": null,
-   "ingreso": "2026-11-27 21:11:04",
-   "estado": "ingresando",
-   "orden": 599000
+   "ingreso": "2026-11-27 21:11:04"
   },
   {
    "id": "redmi-a5-poco-c71-64-gb",
@@ -288,10 +275,7 @@
    "precio": 699000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-12-11 11:42:23",
-   "estado": "ingresando",
-   "llega": "2026-12-14",
-   "orden": 699000
+   "ingreso": "2026-12-11 11:42:23"
   },
   {
    "id": "iphone-13-128-gb-usado-3",
@@ -302,8 +286,7 @@
    "precio": 739000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-12-03 13:55:01",
-   "estado": "vendido"
+   "ingreso": "2026-12-03 13:55:01"
   },
   {
    "id": "iphone-14-128-gb-usado",
@@ -325,10 +308,7 @@
    "precio": 819000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-12-11 11:40:29",
-   "estado": "ingresando",
-   "llega": "2026-12-14",
-   "orden": 819000
+   "ingreso": "2026-12-11 11:40:29"
   },
   {
    "id": "iphone-14-128-gb-usado-3",
@@ -339,10 +319,7 @@
    "precio": 819000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-12-11 11:41:11",
-   "estado": "ingresando",
-   "llega": "2026-12-14",
-   "orden": 819000
+   "ingreso": "2026-12-11 11:41:11"
   },
   {
    "id": "iphone-15-128-gb-usado",
@@ -353,8 +330,7 @@
    "precio": 929000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-09-15 12:21:56",
-   "estado": "vendido"
+   "ingreso": "2026-09-15 12:21:56"
   },
   {
    "id": "iphone-13-pro-256-gb-usado",
@@ -365,10 +341,7 @@
    "precio": 949000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-12-11 11:45:40",
-   "estado": "ingresando",
-   "llega": "2026-12-14",
-   "orden": 949000
+   "ingreso": "2026-12-11 11:45:40"
   },
   {
    "id": "iphone-15-128-gb-usado-2",
@@ -401,8 +374,7 @@
    "precio": 1129000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-11-27 21:23:49",
-   "estado": "vendido"
+   "ingreso": "2026-11-27 21:23:49"
   },
   {
    "id": "iphone-16-128-gb-usado",
@@ -490,8 +462,7 @@
    "precio": 1399000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-11-27 21:24:59",
-   "estado": "vendido"
+   "ingreso": "2026-11-27 21:24:59"
   },
   {
    "id": "iphone-16-pro-256-gb-usado",
@@ -524,8 +495,7 @@
    "precio": 1609000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-11-18 12:58:45",
-   "estado": "vendido"
+   "ingreso": "2026-11-18 12:58:45"
   },
   {
    "id": "iphone-17-pro-256-gb-usado",
@@ -580,8 +550,7 @@
    "precio": 2199000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-11-27 21:29:28",
-   "estado": "vendido"
+   "ingreso": "2026-11-27 21:29:28"
   },
   {
    "id": "iphone-17-pro-max-256-gb-usado-3",
@@ -592,8 +561,7 @@
    "precio": 2249000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-11-26 17:22:57",
-   "estado": "vendido"
+   "ingreso": "2026-11-26 17:22:57"
   }
  ]
 }
