@@ -1,11 +1,11 @@
 {
- "generado": "2026-12-11T09:45:44",
+ "generado": "2026-12-16T09:59:16",
  "origen": "Precios App",
- "dolar": 1680,
+ "dolar": 1700,
  "tarjeta": {
   "3": 25,
-  "6": 45,
-  "12": 90
+  "6": 43,
+  "12": 86
  },
  "redondeo_cuota": 100
 }
