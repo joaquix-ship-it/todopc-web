@@ -6,7 +6,7 @@
    "sub": "iPhone",
    "nombre": "iPhone 15",
    "det": "128 GB · Nuevo sellado",
-   "precio": 1349000,
+   "precio": 1359000,
    "tag": null,
    "foto": "fotos/cel-iphone-15-128-gb.jpg",
    "id": "iphone-15-128-gb",
@@ -62,7 +62,7 @@
    "sub": "iPhone",
    "nombre": "iPhone 17",
    "det": "256 GB · Nuevo sellado",
-   "precio": 1799000,
+   "precio": 1819000,
    "tag": null,
    "foto": "fotos/cel-iphone-17-256-gb.jpg",
    "id": "iphone-17-256-gb",
@@ -95,6 +95,7 @@
    "foto": "fotos/cel-iphone-17-pro-256-gb.jpg",
    "id": "iphone-17-pro-256-gb",
    "nuevo": false,
+   "estado": "vendido",
    "alta": "2026-11-01",
    "specs": {
     "pantalla": "6,3\"",
@@ -115,15 +116,14 @@
     "frontal": "18 MP",
     "bateria": "Hasta 31 h",
     "bat_nota": "de video"
-   },
-   "estado": "vendido"
+   }
   },
   {
    "rubro": "celulares",
    "sub": "iPhone",
    "nombre": "iPhone 18 Pro",
    "det": "256 GB · Nuevo sellado",
-   "precio": 2449000,
+   "precio": 2499000,
    "tag": null,
    "foto": "fotos/cel-iphone-18-pro-256-gb.jpg",
    "id": "iphone-18-pro-256-gb",
@@ -401,9 +401,21 @@
   {
    "rubro": "celulares",
    "sub": "Motorola",
+   "nombre": "Moto G17",
+   "det": "128 GB",
+   "precio": 369000,
+   "tag": "llego",
+   "foto": "fotos/cel-moto-g17-128-gb.jpg",
+   "id": "moto-g17-128-gb",
+   "nuevo": true,
+   "alta": "2026-12-16"
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Motorola",
    "nombre": "Moto G35",
    "det": "256 GB",
-   "precio": 399000,
+   "precio": 409000,
    "tag": null,
    "foto": "fotos/cel-moto-g35-256-gb.jpg",
    "id": "moto-g35-256-gb",
@@ -588,6 +600,9 @@
    "foto": "fotos/cel-iphone-13-128-gb-usado-2.jpg",
    "id": "iphone-13-128-gb-usado-2",
    "nuevo": true,
+   "estado": "ingresando",
+   "llega": "2026-12-14",
+   "orden": 699000,
    "alta": "2026-12-10",
    "specs": {
     "pantalla": "6,1\"",
@@ -604,10 +619,7 @@
     "frontal": "12 MP",
     "bateria": "Hasta 19 h",
     "bat_nota": "de video"
-   },
-   "estado": "ingresando",
-   "llega": "2026-12-14",
-   "orden": 699000
+   }
   },
   {
    "rubro": "celulares",
@@ -675,6 +687,9 @@
    "foto": "fotos/cel-iphone-14-128-gb-usado-3.jpg",
    "id": "iphone-14-128-gb-usado-3",
    "nuevo": true,
+   "estado": "ingresando",
+   "llega": "2026-12-14",
+   "orden": 819000,
    "alta": "2026-12-11",
    "specs": {
     "pantalla": "6,1\"",
@@ -691,10 +706,7 @@
     "frontal": "12 MP",
     "bateria": "Hasta 20 h",
     "bat_nota": "de video"
-   },
-   "estado": "ingresando",
-   "llega": "2026-12-14",
-   "orden": 819000
+   }
   },
   {
    "rubro": "celulares",
@@ -706,10 +718,10 @@
    "foto": "fotos/cel-iphone-13-pro-256-gb-usado.jpg",
    "id": "iphone-13-pro-256-gb-usado",
    "nuevo": true,
-   "alta": "2026-12-11",
    "estado": "ingresando",
    "llega": "2026-12-14",
-   "orden": 949000
+   "orden": 949000,
+   "alta": "2026-12-11"
   },
   {
    "rubro": "celulares",
@@ -1073,6 +1085,7 @@
    "foto": "fotos/cel-iphone-17-pro-256-gb-usado.jpg",
    "id": "iphone-17-pro-256-gb-usado",
    "nuevo": false,
+   "estado": "vendido",
    "alta": "2026-11-28",
    "specs": {
     "pantalla": "6,3\"",
@@ -1093,8 +1106,7 @@
     "frontal": "18 MP",
     "bateria": "Hasta 31 h",
     "bat_nota": "de video"
-   },
-   "estado": "vendido"
+   }
   },
   {
    "rubro": "celulares",
@@ -1106,6 +1118,7 @@
    "foto": "fotos/cel-iphone-17-pro-256-gb-usado-2.jpg",
    "id": "iphone-17-pro-256-gb-usado-2",
    "nuevo": true,
+   "estado": "vendido",
    "alta": "2026-12-11",
    "specs": {
     "pantalla": "6,3\"",
@@ -1126,8 +1139,7 @@
     "frontal": "18 MP",
     "bateria": "Hasta 31 h",
     "bat_nota": "de video"
-   },
-   "estado": "vendido"
+   }
   },
   {
    "rubro": "celulares",
@@ -1139,6 +1151,7 @@
    "foto": "fotos/cel-iphone-17-pro-256-gb-usado-3.jpg",
    "id": "iphone-17-pro-256-gb-usado-3",
    "nuevo": true,
+   "estado": "vendido",
    "alta": "2026-12-11",
    "specs": {
     "pantalla": "6,3\"",
@@ -1159,8 +1172,7 @@
     "frontal": "18 MP",
     "bateria": "Hasta 31 h",
     "bat_nota": "de video"
-   },
-   "estado": "vendido"
+   }
   },
   {
    "rubro": "celulares",
@@ -1472,7 +1484,7 @@
    "sub": "Cables",
    "nombre": "Adaptador HDMI a VGA con audio",
    "det": "Para conectar la PC o notebook a un monitor o proyector VGA",
-   "precio": 11000,
+   "precio": 12000,
    "tag": null,
    "foto": "fotos/a-a1770137242b5494245a9b2becf54fdd.jpg",
    "id": "adaptador-hdmi-a-vga-con-audio",
@@ -1511,7 +1523,7 @@
    "sub": "Cartuchos de tinta",
    "nombre": "Cartucho HP 667 color original",
    "det": "3YM78AL",
-   "precio": 32000,
+   "precio": 33000,
    "tag": null,
    "foto": "fotos/a-f13ac0cdf5d8e90086776a2432f62f66.jpg",
    "id": "cartucho-hp-667-color-original",
@@ -1563,7 +1575,7 @@
    "sub": "Impresoras",
    "nombre": "Impresora láser Brother HL-1200",
    "det": "Blanco y negro",
-   "precio": 249000,
+   "precio": 253000,
    "tag": null,
    "foto": "fotos/a-e66a8365a33e9f287770526bbe24417d.jpg",
    "id": "impresora-laser-brother-hl-1200",
@@ -1589,7 +1601,7 @@
    "sub": "Estabilizadores",
    "nombre": "Estabilizador de tensión Forza 900 VA",
    "det": "FVR-902A",
-   "precio": 43000,
+   "precio": 45000,
    "tag": null,
    "foto": "fotos/a-ace114da9d847355b0373aed213ae9a5.jpg",
    "id": "estabilizador-de-tension-forza-900-va",
@@ -1667,7 +1679,7 @@
    "sub": "De mano",
    "nombre": "Set de 2 micrófonos inalámbricos recargables Netmak",
    "det": "Carga USB-C",
-   "precio": 45000,
+   "precio": 47000,
    "tag": null,
    "foto": "fotos/a-f8e159f8f6f6a168a444ed602f8da6ec.jpg",
    "id": "set-de-2-microfonos-inalambricos-recargables-netmak",
@@ -1771,7 +1783,7 @@
    "sub": "Exterior",
    "nombre": "Cámara Wi-Fi TP-Link Tapo C520WS para exterior",
    "det": "2K · Motorizada · IP66",
-   "precio": 102000,
+   "precio": 105000,
    "tag": null,
    "foto": "fotos/a-911b542aba4be0a4e8312a3053e2f1ba.jpg",
    "id": "camara-wi-fi-tp-link-tapo-c520ws-para-exterior",
@@ -2135,7 +2147,7 @@
    "sub": "Monitores",
    "nombre": "Monitor Philips 18.5\" 193V5",
    "det": "LED · HDMI",
-   "precio": 169000,
+   "precio": 179000,
    "tag": null,
    "foto": "fotos/a-cbcf0c219c6d905365f9b5afdca8ed82.jpg",
    "id": "monitor-philips-18-5-193v5",
@@ -3825,7 +3837,7 @@
    "sub": "Tóners",
    "nombre": "Toner Laser Gold HP 248AC C/Chip M15/M28/137A",
    "det": "",
-   "precio": 21000,
+   "precio": 22000,
    "tag": null,
    "foto": "fotos/a-88355eddf22e6b28db247ef7338ade3f.jpg",
    "id": "toner-laser-gold-hp-248ac-c-chip-m15-m28-137a",
@@ -3838,7 +3850,7 @@
    "sub": "Tóners",
    "nombre": "Drum Unit Gtc Brother DR1060 Para 1118/1110E/1510",
    "det": "",
-   "precio": 20000,
+   "precio": 21000,
    "tag": null,
    "foto": "fotos/a-88355eddf22e6b28db247ef7338ade3f.jpg",
    "id": "drum-unit-gtc-brother-dr1060-para-1118-1110e-1510",
@@ -3877,7 +3889,7 @@
    "sub": "Tóners",
    "nombre": "Drum Unit Laser Gold Brother DR660 LA-BRUNID660",
    "det": "",
-   "precio": 22000,
+   "precio": 21000,
    "tag": null,
    "foto": "fotos/a-88355eddf22e6b28db247ef7338ade3f.jpg",
    "id": "drum-unit-laser-gold-brother-dr660-la-brunid660",
@@ -3916,7 +3928,7 @@
    "sub": "Tóners",
    "nombre": "Drum Unit Gtc Brother DR820/880/3400 L5500DN/L6200",
    "det": "",
-   "precio": 36000,
+   "precio": 37000,
    "tag": null,
    "foto": "fotos/a-88355eddf22e6b28db247ef7338ade3f.jpg",
    "id": "drum-unit-gtc-brother-dr820-880-3400-l5500dn-l6200",
@@ -3955,7 +3967,7 @@
    "sub": "Tóners",
    "nombre": "Toner Gtc HP CF226A Negro M402DN/M426DW",
    "det": "",
-   "precio": 29000,
+   "precio": 30000,
    "tag": null,
    "foto": "fotos/a-88355eddf22e6b28db247ef7338ade3f.jpg",
    "id": "toner-gtc-hp-cf226a-negro-m402dn-m426dw",
@@ -4237,6 +4249,19 @@
    "nuevo": false,
    "tp": "TP00258",
    "alta": "2026-12-05"
+  },
+  {
+   "rubro": "parlantes",
+   "sub": "Para fiestas",
+   "nombre": "Parlante Noblex Sq108g1 3100w",
+   "det": "",
+   "precio": 209000,
+   "tag": null,
+   "foto": "fotos/a-14f779153a854d3b647502b822aeee32.jpg",
+   "id": "parlante-noblex-sq108g1-3100w",
+   "nuevo": false,
+   "tp": "TP00259",
+   "alta": "2026-12-16"
   }
  ]
 }
