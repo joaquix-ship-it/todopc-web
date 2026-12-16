@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T12:16:46",
+ "generado": "2026-12-16T14:41:34",
  "origen": "Precios App",
  "productos": [
   {
@@ -158,12 +158,23 @@
    "ingreso": "2026-06-26 14:10:26"
   },
   {
+   "id": "moto-g17-128-gb",
+   "rubro": "celulares",
+   "sub": "Motorola",
+   "nombre": "Moto G17",
+   "det": "128 GB",
+   "precio": 369000,
+   "tag": null,
+   "foto": null,
+   "ingreso": "2026-12-16 17:40:01"
+  },
+  {
    "id": "moto-g35-256-gb",
    "rubro": "celulares",
    "sub": "Motorola",
    "nombre": "Moto G35",
    "det": "256 GB",
-   "precio": 399000,
+   "precio": 409000,
    "tag": null,
    "foto": null,
    "ingreso": "2026-07-16 18:47:03"
