@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "productos": [
   {
    "rubro": "celulares",
@@ -246,7 +246,7 @@
    "sub": "Samsung",
    "nombre": "Galaxy A17",
    "det": "128 GB · 6 GB RAM",
-   "precio": 379000,
+   "precio": 389000,
    "tag": null,
    "foto": "fotos/cel-galaxy-a17-128-gb.jpg",
    "id": "galaxy-a17-128-gb",
@@ -310,7 +310,7 @@
    "sub": "Samsung",
    "nombre": "Galaxy A57",
    "det": "256 GB",
-   "precio": 889000,
+   "precio": 899000,
    "tag": null,
    "foto": "fotos/cel-galaxy-a57-256-gb.jpg",
    "id": "galaxy-a57-256-gb",
@@ -452,18 +452,6 @@
     "bateria": "5.200",
     "bat_nota": "mAh"
    }
-  },
-  {
-   "rubro": "celulares",
-   "sub": "Motorola",
-   "nombre": "Moto G86",
-   "det": "256 GB",
-   "precio": 599000,
-   "tag": null,
-   "foto": "fotos/cel-moto-g86-256-gb.jpg",
-   "id": "moto-g86-256-gb",
-   "nuevo": false,
-   "alta": "2026-11-28"
   },
   {
    "rubro": "celulares",
@@ -620,34 +608,6 @@
   {
    "rubro": "celulares",
    "sub": "Usados",
-   "nombre": "iPhone 13",
-   "det": "128 GB · Blanco Estelar · batería 100 % · Batería reemplazada por nosotros",
-   "precio": 739000,
-   "tag": "usado",
-   "foto": "fotos/cel-iphone-13-128-gb-usado-3.jpg",
-   "id": "iphone-13-128-gb-usado-3",
-   "nuevo": true,
-   "alta": "2026-12-11",
-   "specs": {
-    "pantalla": "6,1\"",
-    "traseras": [
-     [
-      "12 MP",
-      "principal"
-     ],
-     [
-      "12 MP",
-      "ultra gran angular"
-     ]
-    ],
-    "frontal": "12 MP",
-    "bateria": "Hasta 19 h",
-    "bat_nota": "de video"
-   }
-  },
-  {
-   "rubro": "celulares",
-   "sub": "Usados",
    "nombre": "iPhone 14",
    "det": "128 GB · Morado · batería 86 %",
    "precio": 769000,
@@ -732,9 +692,21 @@
   {
    "rubro": "celulares",
    "sub": "Usados",
+   "nombre": "iPhone 13 Pro",
+   "det": "256 GB · Plata · batería 100 % · Batería reemplazada orig",
+   "precio": 949000,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-13-pro-256-gb-usado.jpg",
+   "id": "iphone-13-pro-256-gb-usado",
+   "nuevo": true,
+   "alta": "2026-12-11"
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
    "nombre": "iPhone 15",
-   "det": "128 GB · Negro · batería 85 %",
-   "precio": 929000,
+   "det": "128 GB · Rosa · batería 87 %",
+   "precio": 949000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-15-128-gb-usado.jpg",
    "id": "iphone-15-128-gb-usado",
@@ -760,20 +732,8 @@
   {
    "rubro": "celulares",
    "sub": "Usados",
-   "nombre": "iPhone 13 Pro",
-   "det": "256 GB · Plata · batería 100 % · Batería reemplazada orig",
-   "precio": 949000,
-   "tag": "usado",
-   "foto": "fotos/cel-iphone-13-pro-256-gb-usado.jpg",
-   "id": "iphone-13-pro-256-gb-usado",
-   "nuevo": true,
-   "alta": "2026-12-11"
-  },
-  {
-   "rubro": "celulares",
-   "sub": "Usados",
    "nombre": "iPhone 15",
-   "det": "128 GB · Rosa · batería 87 %",
+   "det": "128 GB · Negro · batería 86 %",
    "precio": 949000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-15-128-gb-usado-2.jpg",
@@ -800,41 +760,13 @@
   {
    "rubro": "celulares",
    "sub": "Usados",
-   "nombre": "iPhone 15",
-   "det": "128 GB · Negro · batería 86 %",
-   "precio": 949000,
-   "tag": "usado",
-   "foto": "fotos/cel-iphone-15-128-gb-usado-3.jpg",
-   "id": "iphone-15-128-gb-usado-3",
-   "nuevo": false,
-   "alta": "2026-11-28",
-   "specs": {
-    "pantalla": "6,1\"",
-    "traseras": [
-     [
-      "48 MP",
-      "principal"
-     ],
-     [
-      "12 MP",
-      "ultra gran angular"
-     ]
-    ],
-    "frontal": "12 MP",
-    "bateria": "Hasta 20 h",
-    "bat_nota": "de video"
-   }
-  },
-  {
-   "rubro": "celulares",
-   "sub": "Usados",
    "nombre": "iPhone 15 Pro",
-   "det": "128 GB · Titanio Azul · batería 86 %",
-   "precio": 1129000,
+   "det": "128 GB · Titanio Negro · batería 87 %",
+   "precio": 1144999,
    "tag": "usado",
    "foto": "fotos/cel-iphone-15-pro-128-gb-usado.jpg",
    "id": "iphone-15-pro-128-gb-usado",
-   "nuevo": false,
+   "nuevo": true,
    "alta": "2026-11-28",
    "specs": {
     "pantalla": "6,1\"",
@@ -861,8 +793,8 @@
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 16",
-   "det": "128 GB · Negro · batería 87 % · Sin caja original",
-   "precio": 1129000,
+   "det": "128 GB · Negro · batería 87 %",
+   "precio": 1150000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-16-128-gb-usado.jpg",
    "id": "iphone-16-128-gb-usado",
@@ -888,45 +820,13 @@
   {
    "rubro": "celulares",
    "sub": "Usados",
-   "nombre": "iPhone 15 Pro",
-   "det": "128 GB · Titanio Negro · batería 87 %",
-   "precio": 1149000,
-   "tag": "usado",
-   "foto": "fotos/cel-iphone-15-pro-128-gb-usado-2.jpg",
-   "id": "iphone-15-pro-128-gb-usado-2",
-   "nuevo": true,
-   "alta": "2026-12-14",
-   "specs": {
-    "pantalla": "6,1\"",
-    "traseras": [
-     [
-      "48 MP",
-      "principal"
-     ],
-     [
-      "12 MP",
-      "ultra gran angular"
-     ],
-     [
-      "12 MP",
-      "teleobjetivo 3x"
-     ]
-    ],
-    "frontal": "12 MP",
-    "bateria": "Hasta 23 h",
-    "bat_nota": "de video"
-   }
-  },
-  {
-   "rubro": "celulares",
-   "sub": "Usados",
    "nombre": "iPhone 16",
-   "det": "128 GB · Blanco · batería 92 %",
-   "precio": 1179000,
+   "det": "128 GB · Negro · batería 86 %",
+   "precio": 1159000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-16-128-gb-usado-2.jpg",
    "id": "iphone-16-128-gb-usado-2",
-   "nuevo": false,
+   "nuevo": true,
    "alta": "2026-11-01",
    "specs": {
     "pantalla": "6,1\"",
@@ -949,7 +849,7 @@
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 16",
-   "det": "128 GB · Blanco · batería 91 %",
+   "det": "128 GB · Blanco · batería 92 %",
    "precio": 1179000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-16-128-gb-usado-3.jpg",
@@ -977,13 +877,41 @@
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 16",
-   "det": "128 GB · Negro · batería 100 % · 5 meses de uso - aun garantia oficial",
-   "precio": 1249000,
+   "det": "128 GB · Blanco · batería 91 %",
+   "precio": 1179000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-16-128-gb-usado-4.jpg",
    "id": "iphone-16-128-gb-usado-4",
    "nuevo": false,
    "alta": "2026-11-24",
+   "specs": {
+    "pantalla": "6,1\"",
+    "traseras": [
+     [
+      "48 MP",
+      "principal"
+     ],
+     [
+      "12 MP",
+      "ultra gran angular"
+     ]
+    ],
+    "frontal": "12 MP",
+    "bateria": "Hasta 22 h",
+    "bat_nota": "de video"
+   }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 16",
+   "det": "128 GB · Negro · batería 100 % · 5 meses de uso - aun garantia oficial",
+   "precio": 1249000,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-16-128-gb-usado-5.jpg",
+   "id": "iphone-16-128-gb-usado-5",
+   "nuevo": false,
+   "alta": "2026-12-16",
    "specs": {
     "pantalla": "6,1\"",
     "traseras": [
@@ -1038,7 +966,7 @@
    "sub": "Usados",
    "nombre": "iPhone 16 Pro",
    "det": "128 GB · Titanio Del Desierto · batería 89 %",
-   "precio": 1389000,
+   "precio": 1399000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-16-pro-128-gb-usado-2.jpg",
    "id": "iphone-16-pro-128-gb-usado-2",
@@ -1069,40 +997,8 @@
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 16 Pro",
-   "det": "128 GB · Titanio Blanco · batería 92 %",
-   "precio": 1399000,
-   "tag": "usado",
-   "foto": "fotos/cel-iphone-16-pro-128-gb-usado-3.jpg",
-   "id": "iphone-16-pro-128-gb-usado-3",
-   "nuevo": false,
-   "alta": "2026-12-14",
-   "specs": {
-    "pantalla": "6,3\"",
-    "traseras": [
-     [
-      "48 MP",
-      "principal"
-     ],
-     [
-      "48 MP",
-      "ultra gran angular"
-     ],
-     [
-      "12 MP",
-      "teleobjetivo 5x"
-     ]
-    ],
-    "frontal": "12 MP",
-    "bateria": "Hasta 27 h",
-    "bat_nota": "de video"
-   }
-  },
-  {
-   "rubro": "celulares",
-   "sub": "Usados",
-   "nombre": "iPhone 16 Pro",
    "det": "256 GB · Titanio Blanco · batería 89 %",
-   "precio": 1459000,
+   "precio": 1479000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-16-pro-256-gb-usado.jpg",
    "id": "iphone-16-pro-256-gb-usado",
@@ -1134,7 +1030,7 @@
    "sub": "Usados",
    "nombre": "iPhone 17",
    "det": "256 GB · Salvia · batería 99 %",
-   "precio": 1569000,
+   "precio": 1599000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-17-256-gb-usado.jpg",
    "id": "iphone-17-256-gb-usado",
@@ -1156,18 +1052,6 @@
     "bateria": "Hasta 30 h",
     "bat_nota": "de video"
    }
-  },
-  {
-   "rubro": "celulares",
-   "sub": "Usados",
-   "nombre": "iPhone 16 Pro Max",
-   "det": "256 GB · Titanio Natural · batería 90 %",
-   "precio": 1609000,
-   "tag": "usado",
-   "foto": "fotos/cel-iphone-16-pro-max-256-gb-usado.jpg",
-   "id": "iphone-16-pro-max-256-gb-usado",
-   "nuevo": false,
-   "alta": "2026-11-21"
   },
   {
    "rubro": "celulares",
@@ -1276,70 +1160,6 @@
    "id": "iphone-17-pro-max-256-gb-usado",
    "nuevo": true,
    "alta": "2026-11-27",
-   "specs": {
-    "pantalla": "6,9\"",
-    "traseras": [
-     [
-      "48 MP",
-      "principal"
-     ],
-     [
-      "48 MP",
-      "ultra gran angular"
-     ],
-     [
-      "48 MP",
-      "teleobjetivo 4x"
-     ]
-    ],
-    "frontal": "18 MP",
-    "bateria": "Hasta 37 h",
-    "bat_nota": "de video"
-   }
-  },
-  {
-   "rubro": "celulares",
-   "sub": "Usados",
-   "nombre": "iPhone 17 Pro Max",
-   "det": "256 GB · Naranja Cósmico · batería 99 %",
-   "precio": 2199000,
-   "tag": "usado",
-   "foto": "fotos/cel-iphone-17-pro-max-256-gb-usado-2.jpg",
-   "id": "iphone-17-pro-max-256-gb-usado-2",
-   "nuevo": false,
-   "alta": "2026-12-14",
-   "specs": {
-    "pantalla": "6,9\"",
-    "traseras": [
-     [
-      "48 MP",
-      "principal"
-     ],
-     [
-      "48 MP",
-      "ultra gran angular"
-     ],
-     [
-      "48 MP",
-      "teleobjetivo 4x"
-     ]
-    ],
-    "frontal": "18 MP",
-    "bateria": "Hasta 37 h",
-    "bat_nota": "de video"
-   }
-  },
-  {
-   "rubro": "celulares",
-   "sub": "Usados",
-   "nombre": "iPhone 17 Pro Max",
-   "det": "256 GB · Plata · batería 100 % · 2 meses de uso 56 ciclos",
-   "precio": 2249000,
-   "tag": "usado",
-   "foto": "fotos/cel-iphone-17-pro-max-256-gb-usado-3.jpg",
-   "id": "iphone-17-pro-max-256-gb-usado-3",
-   "nuevo": false,
-   "alta": "2026-12-14",
    "specs": {
     "pantalla": "6,9\"",
     "traseras": [
