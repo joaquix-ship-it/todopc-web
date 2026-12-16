@@ -115,7 +115,8 @@
     "frontal": "18 MP",
     "bateria": "Hasta 31 h",
     "bat_nota": "de video"
-   }
+   },
+   "estado": "vendido"
   },
   {
    "rubro": "celulares",
@@ -603,7 +604,10 @@
     "frontal": "12 MP",
     "bateria": "Hasta 19 h",
     "bat_nota": "de video"
-   }
+   },
+   "estado": "ingresando",
+   "llega": "2026-12-14",
+   "orden": 699000
   },
   {
    "rubro": "celulares",
@@ -687,7 +691,10 @@
     "frontal": "12 MP",
     "bateria": "Hasta 20 h",
     "bat_nota": "de video"
-   }
+   },
+   "estado": "ingresando",
+   "llega": "2026-12-14",
+   "orden": 819000
   },
   {
    "rubro": "celulares",
@@ -699,7 +706,10 @@
    "foto": "fotos/cel-iphone-13-pro-256-gb-usado.jpg",
    "id": "iphone-13-pro-256-gb-usado",
    "nuevo": true,
-   "alta": "2026-12-11"
+   "alta": "2026-12-11",
+   "estado": "ingresando",
+   "llega": "2026-12-14",
+   "orden": 949000
   },
   {
    "rubro": "celulares",
@@ -1083,7 +1093,8 @@
     "frontal": "18 MP",
     "bateria": "Hasta 31 h",
     "bat_nota": "de video"
-   }
+   },
+   "estado": "vendido"
   },
   {
    "rubro": "celulares",
@@ -1115,7 +1126,8 @@
     "frontal": "18 MP",
     "bateria": "Hasta 31 h",
     "bat_nota": "de video"
-   }
+   },
+   "estado": "vendido"
   },
   {
    "rubro": "celulares",
@@ -1147,7 +1159,8 @@
     "frontal": "18 MP",
     "bateria": "Hasta 31 h",
     "bat_nota": "de video"
-   }
+   },
+   "estado": "vendido"
   },
   {
    "rubro": "celulares",
