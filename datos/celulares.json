@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T09:26:15",
+ "generado": "2026-12-17T10:01:33",
  "origen": "Precios App",
  "productos": [
   {
@@ -411,7 +411,8 @@
    "precio": 1249000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-11-23 20:05:20"
+   "ingreso": "2026-11-23 20:05:20",
+   "estado": "vendido"
   },
   {
    "id": "iphone-16-pro-128-gb-usado",
