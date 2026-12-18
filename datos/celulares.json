@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T10:01:33",
+ "generado": "2026-12-18T09:07:22",
  "origen": "Precios App",
  "productos": [
   {
@@ -308,6 +308,17 @@
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 14",
+   "det": "128 GB · Blanco Estelar · batería 100 % · Batería reemplazada orig",
+   "precio": 819000,
+   "tag": "usado",
+   "foto": null,
+   "ingreso": "2026-12-18 11:56:34"
+  },
+  {
+   "id": "iphone-14-128-gb-usado-4",
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 14",
    "det": "128 GB · Medianoche · batería 100 % · Batería reemplazada orig",
    "precio": 819000,
    "tag": "usado",
@@ -423,10 +434,22 @@
    "precio": 1389000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-11-27 21:26:45"
+   "ingreso": "2026-11-27 21:26:45",
+   "estado": "vendido"
   },
   {
    "id": "iphone-16-pro-128-gb-usado-2",
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 16 Pro",
+   "det": "128 GB · Titanio Negro · batería 91 %",
+   "precio": 1399000,
+   "tag": "usado",
+   "foto": null,
+   "ingreso": "2026-12-18 11:53:23"
+  },
+  {
+   "id": "iphone-16-pro-128-gb-usado-3",
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 16 Pro",
