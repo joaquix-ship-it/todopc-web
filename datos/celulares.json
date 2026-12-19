@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T21:50:02",
+ "generado": "2026-12-19T16:15:34",
  "origen": "Precios App",
  "productos": [
   {
@@ -276,7 +276,8 @@
    "precio": 699000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-12-19 00:42:58"
+   "ingreso": "2026-12-19 00:42:58",
+   "estado": "vendido"
   },
   {
    "id": "iphone-13-128-gb-usado-3",
@@ -287,7 +288,8 @@
    "precio": 719000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-12-19 00:42:27"
+   "ingreso": "2026-12-19 00:42:27",
+   "estado": "vendido"
   },
   {
    "id": "iphone-13-128-gb-usado-4",
@@ -331,7 +333,8 @@
    "precio": 779000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-12-19 00:44:58"
+   "ingreso": "2026-12-19 00:44:58",
+   "estado": "vendido"
   },
   {
    "id": "iphone-14-128-gb-usado-4",
@@ -366,7 +369,8 @@
    "precio": 819000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-12-11 11:41:11"
+   "ingreso": "2026-12-11 11:41:11",
+   "estado": "vendido"
   },
   {
    "id": "iphone-13-pro-256-gb-usado",
