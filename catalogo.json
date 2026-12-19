@@ -600,9 +600,6 @@
    "foto": "fotos/cel-iphone-13-128-gb-usado-2.jpg",
    "id": "iphone-13-128-gb-usado-2",
    "nuevo": true,
-   "estado": "ingresando",
-   "llega": "2026-12-14",
-   "orden": 699000,
    "alta": "2026-12-10",
    "specs": {
     "pantalla": "6,1\"",
@@ -624,8 +621,64 @@
   {
    "rubro": "celulares",
    "sub": "Usados",
+   "nombre": "iPhone 13",
+   "det": "128 GB · Medianoche · batería 93 %",
+   "precio": 719000,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-13-128-gb-usado-3.jpg",
+   "id": "iphone-13-128-gb-usado-3",
+   "nuevo": true,
+   "alta": "2026-12-18",
+   "specs": {
+    "pantalla": "6,1\"",
+    "traseras": [
+     [
+      "12 MP",
+      "principal"
+     ],
+     [
+      "12 MP",
+      "ultra gran angular"
+     ]
+    ],
+    "frontal": "12 MP",
+    "bateria": "Hasta 19 h",
+    "bat_nota": "de video"
+   }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 13",
+   "det": "128 GB · Blanco Estelar · batería 90 %",
+   "precio": 719000,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-13-128-gb-usado-4.jpg",
+   "id": "iphone-13-128-gb-usado-4",
+   "nuevo": true,
+   "alta": "2026-12-18",
+   "specs": {
+    "pantalla": "6,1\"",
+    "traseras": [
+     [
+      "12 MP",
+      "principal"
+     ],
+     [
+      "12 MP",
+      "ultra gran angular"
+     ]
+    ],
+    "frontal": "12 MP",
+    "bateria": "Hasta 19 h",
+    "bat_nota": "de video"
+   }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
    "nombre": "iPhone 14",
-   "det": "128 GB · Morado · batería 86 %",
+   "det": "128 GB · Medianoche · batería 87 %",
    "precio": 769000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-14-128-gb-usado.jpg",
@@ -653,8 +706,8 @@
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 14",
-   "det": "128 GB · Blanco Estelar · batería 100 % · Batería reemplazada por orig",
-   "precio": 819000,
+   "det": "128 GB · Morado · batería 86 %",
+   "precio": 769000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-14-128-gb-usado-2.jpg",
    "id": "iphone-14-128-gb-usado-2",
@@ -681,8 +734,8 @@
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 14",
-   "det": "128 GB · Blanco Estelar · batería 100 % · Batería reemplazada orig",
-   "precio": 819000,
+   "det": "128 GB · Blanco Estelar · batería 88 %",
+   "precio": 779000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-14-128-gb-usado-3.jpg",
    "id": "iphone-14-128-gb-usado-3",
@@ -709,11 +762,69 @@
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 14",
-   "det": "128 GB · Medianoche · batería 100 % · Batería reemplazada orig",
+   "det": "128 GB · Blanco Estelar · batería 100 % · Batería reemplazada por orig",
    "precio": 819000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-14-128-gb-usado-4.jpg",
    "id": "iphone-14-128-gb-usado-4",
+   "nuevo": true,
+   "estado": "vendido",
+   "alta": "2026-12-18",
+   "specs": {
+    "pantalla": "6,1\"",
+    "traseras": [
+     [
+      "12 MP",
+      "principal"
+     ],
+     [
+      "12 MP",
+      "ultra gran angular"
+     ]
+    ],
+    "frontal": "12 MP",
+    "bateria": "Hasta 20 h",
+    "bat_nota": "de video"
+   }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 14",
+   "det": "128 GB · Blanco Estelar · batería 100 % · Batería reemplazada orig",
+   "precio": 819000,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-14-128-gb-usado-5.jpg",
+   "id": "iphone-14-128-gb-usado-5",
+   "nuevo": true,
+   "estado": "vendido",
+   "alta": "2026-12-18",
+   "specs": {
+    "pantalla": "6,1\"",
+    "traseras": [
+     [
+      "12 MP",
+      "principal"
+     ],
+     [
+      "12 MP",
+      "ultra gran angular"
+     ]
+    ],
+    "frontal": "12 MP",
+    "bateria": "Hasta 20 h",
+    "bat_nota": "de video"
+   }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 14",
+   "det": "128 GB · Medianoche · batería 100 % · Batería reemplazada orig",
+   "precio": 819000,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-14-128-gb-usado-6.jpg",
+   "id": "iphone-14-128-gb-usado-6",
    "nuevo": true,
    "alta": "2026-12-18",
    "specs": {
@@ -1134,6 +1245,18 @@
   {
    "rubro": "celulares",
    "sub": "Usados",
+   "nombre": "iPhone 16 Pro Max",
+   "det": "256 GB · Titanio Negro · batería 92 %",
+   "precio": 1629000,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-16-pro-max-256-gb-usado.jpg",
+   "id": "iphone-16-pro-max-256-gb-usado",
+   "nuevo": true,
+   "alta": "2026-12-18"
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
    "nombre": "iPhone 17 Pro",
    "det": "256 GB · Plata · batería 92 %",
    "precio": 1899000,
@@ -1168,11 +1291,43 @@
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 17 Pro",
-   "det": "256 GB · Plata · batería 96 %",
-   "precio": 1949000,
+   "det": "256 GB · Azul Profundo · batería 90 %",
+   "precio": 1899000,
    "tag": "usado",
    "foto": "fotos/cel-iphone-17-pro-256-gb-usado-2.jpg",
    "id": "iphone-17-pro-256-gb-usado-2",
+   "nuevo": true,
+   "alta": "2026-12-11",
+   "specs": {
+    "pantalla": "6,3\"",
+    "traseras": [
+     [
+      "48 MP",
+      "principal"
+     ],
+     [
+      "48 MP",
+      "ultra gran angular"
+     ],
+     [
+      "48 MP",
+      "teleobjetivo 4x"
+     ]
+    ],
+    "frontal": "18 MP",
+    "bateria": "Hasta 31 h",
+    "bat_nota": "de video"
+   }
+  },
+  {
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 17 Pro",
+   "det": "256 GB · Plata · batería 96 %",
+   "precio": 1949000,
+   "tag": "usado",
+   "foto": "fotos/cel-iphone-17-pro-256-gb-usado-3.jpg",
+   "id": "iphone-17-pro-256-gb-usado-3",
    "nuevo": true,
    "estado": "vendido",
    "alta": "2026-12-11",
@@ -1204,11 +1359,11 @@
    "det": "256 GB · Plata · batería 100 % · 3 meses de uso",
    "precio": 1999000,
    "tag": "usado",
-   "foto": "fotos/cel-iphone-17-pro-256-gb-usado-3.jpg",
-   "id": "iphone-17-pro-256-gb-usado-3",
+   "foto": "fotos/cel-iphone-17-pro-256-gb-usado-4.jpg",
+   "id": "iphone-17-pro-256-gb-usado-4",
    "nuevo": true,
    "estado": "vendido",
-   "alta": "2026-12-11",
+   "alta": "2026-12-18",
    "specs": {
     "pantalla": "6,3\"",
     "traseras": [
@@ -4357,6 +4512,58 @@
    "nuevo": false,
    "tp": "TP00262",
    "alta": "2026-12-16"
+  },
+  {
+   "rubro": "auriculares",
+   "sub": "Vincha",
+   "nombre": "XTECH Auricular Inalambrico Aurax - BT - Negro - XTH614",
+   "det": "",
+   "precio": 29000,
+   "tag": null,
+   "foto": "fotos/a-84a8e18e0e0f589a6a9eaf41dcc2199b.jpg",
+   "id": "xtech-auricular-inalambrico-aurax-bt-negro-xth614",
+   "nuevo": false,
+   "tp": "TP00263",
+   "alta": "2026-12-18"
+  },
+  {
+   "rubro": "relojes",
+   "sub": "Smartwatch",
+   "nombre": "HAYLOU Solar Lite 2 - 1.43 AMOLED",
+   "det": "",
+   "precio": 83000,
+   "tag": null,
+   "foto": "fotos/a-946a407b045361df568c9fabac40e375.jpg",
+   "id": "haylou-solar-lite-2-1-43-amoled",
+   "nuevo": false,
+   "tp": "TP00264",
+   "alta": "2026-12-18"
+  },
+  {
+   "rubro": "relojes",
+   "sub": "Smartwatch",
+   "nombre": "SCYKEI Civis By CK - Amoled 2,1 Curvo 60Hz - Malla Extra - Black",
+   "det": "",
+   "precio": 82000,
+   "tag": null,
+   "foto": "fotos/a-a8a70cab252d5bc420ef02cd14a6e014.jpg",
+   "id": "scykei-civis-by-ck-amoled-2-1-curvo-60hz-malla-extra-black",
+   "nuevo": false,
+   "tp": "TP00265",
+   "alta": "2026-12-18"
+  },
+  {
+   "rubro": "parlantes",
+   "sub": "Portátiles",
+   "nombre": "Parlante GrooveSplash KLIP XTREME  - BT 5.3 - IPX7 - 12 Hs - Negro - KBS-030BK",
+   "det": "",
+   "precio": 49900,
+   "tag": null,
+   "foto": "fotos/a-f954e74fd1bb2cf11ea019b5a4a38aa2.jpg",
+   "id": "parlante-groovesplash-klip-xtreme-bt-5-3-ipx7-12-hs-negro-kb",
+   "nuevo": false,
+   "tp": "TP00266",
+   "alta": "2026-12-18"
   }
  ]
 }
