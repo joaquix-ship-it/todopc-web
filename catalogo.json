@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-18",
+ "fecha": "2026-12-21",
  "productos": [
   {
    "rubro": "celulares",
@@ -600,6 +600,7 @@
    "foto": "fotos/cel-iphone-13-128-gb-usado-2.jpg",
    "id": "iphone-13-128-gb-usado-2",
    "nuevo": true,
+   "estado": "vendido",
    "alta": "2026-12-10",
    "specs": {
     "pantalla": "6,1\"",
@@ -628,6 +629,7 @@
    "foto": "fotos/cel-iphone-13-128-gb-usado-3.jpg",
    "id": "iphone-13-128-gb-usado-3",
    "nuevo": true,
+   "estado": "vendido",
    "alta": "2026-12-18",
    "specs": {
     "pantalla": "6,1\"",
@@ -740,6 +742,7 @@
    "foto": "fotos/cel-iphone-14-128-gb-usado-3.jpg",
    "id": "iphone-14-128-gb-usado-3",
    "nuevo": true,
+   "estado": "vendido",
    "alta": "2026-12-11",
    "specs": {
     "pantalla": "6,1\"",
@@ -826,6 +829,7 @@
    "foto": "fotos/cel-iphone-14-128-gb-usado-6.jpg",
    "id": "iphone-14-128-gb-usado-6",
    "nuevo": true,
+   "estado": "vendido",
    "alta": "2026-12-18",
    "specs": {
     "pantalla": "6,1\"",
@@ -1435,7 +1439,7 @@
    "sub": "Portátiles",
    "nombre": "Parlante JBL Flip 7",
    "det": "Bluetooth · Resistente al agua",
-   "precio": 259000,
+   "precio": 267000,
    "tag": null,
    "foto": "fotos/a-8e2a4f7ff8d6572d73be6a98d0c179db.jpg",
    "id": "parlante-jbl-flip-7",
@@ -4564,6 +4568,84 @@
    "nuevo": false,
    "tp": "TP00266",
    "alta": "2026-12-18"
+  },
+  {
+   "rubro": "mouses",
+   "sub": "Teclados",
+   "nombre": "Teclado c/Cable GENIUS KB-100 Negro",
+   "det": "",
+   "precio": 15000,
+   "tag": null,
+   "foto": "fotos/a-352aad567a8bf5b1f34c17ce9ff679a8.jpg",
+   "id": "teclado-c-cable-genius-kb-100-negro",
+   "nuevo": false,
+   "tp": "TP00267",
+   "alta": "2026-12-21"
+  },
+  {
+   "rubro": "mouses",
+   "sub": "Combos teclado y mouse",
+   "nombre": "Combo Teclado y Mouse Genius KM-1000SE",
+   "det": "",
+   "precio": 22000,
+   "tag": null,
+   "foto": "fotos/a-2a4bca1acdc1ab5f3b4175e696862ba0.jpg",
+   "id": "combo-teclado-y-mouse-genius-km-1000se",
+   "nuevo": false,
+   "tp": "TP00268",
+   "alta": "2026-12-21"
+  },
+  {
+   "rubro": "mouses",
+   "sub": "Combos teclado y mouse",
+   "nombre": "Combo Teclado y Mouse Logitech MK120 Español",
+   "det": "",
+   "precio": 26000,
+   "tag": null,
+   "foto": "fotos/a-8a02af649986fef68658b4ebbf33f46b.jpg",
+   "id": "combo-teclado-y-mouse-logitech-mk120-espanol",
+   "nuevo": false,
+   "tp": "TP00269",
+   "alta": "2026-12-21"
+  },
+  {
+   "rubro": "computacion",
+   "sub": "Monitores",
+   "nombre": "Monitor AOC 24B30H2 23,8\" IPS FHD (1920 x 1080) 100Hz 4ms Ficha USA",
+   "det": "",
+   "precio": 191000,
+   "tag": null,
+   "foto": "fotos/a-f77733f29380eb64936691f8968e5988.jpg",
+   "id": "monitor-aoc-24b30h2-23-8-ips-fhd-1920-x-1080-100hz-4ms-ficha",
+   "nuevo": false,
+   "tp": "TP00270",
+   "alta": "2026-12-21"
+  },
+  {
+   "rubro": "relojes",
+   "sub": "Smartwatch",
+   "nombre": "REDMI WATCH 6 ACTIVE",
+   "det": "",
+   "precio": 109000,
+   "tag": null,
+   "foto": "fotos/a-eee0ac87f6ba632ce23e6422af8f9ac0.jpg",
+   "id": "redmi-watch-6-active",
+   "nuevo": false,
+   "tp": "TP00271",
+   "alta": "2026-12-21"
+  },
+  {
+   "rubro": "relojes",
+   "sub": "Smartwatch",
+   "nombre": "REDMI WATCH 6 LITE",
+   "det": "",
+   "precio": 149000,
+   "tag": null,
+   "foto": "fotos/a-904762843f09b8b2a356cde9bfb8296e.jpg",
+   "id": "redmi-watch-6-lite",
+   "nuevo": false,
+   "tp": "TP00272",
+   "alta": "2026-12-21"
   }
  ]
 }
