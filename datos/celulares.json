@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T17:48:11",
+ "generado": "2026-12-22T17:48:43",
  "origen": "Precios App",
  "productos": [
   {
@@ -76,17 +76,6 @@
    "nombre": "Galaxy A07",
    "det": "64 GB",
    "precio": 289000,
-   "tag": null,
-   "foto": null,
-   "ingreso": "2026-06-26 14:10:26"
-  },
-  {
-   "id": "galaxy-a16-128-gb",
-   "rubro": "celulares",
-   "sub": "Samsung",
-   "nombre": "Galaxy A16",
-   "det": "128 GB · 4 GB RAM",
-   "precio": 349000,
    "tag": null,
    "foto": null,
    "ingreso": "2026-06-26 14:10:26"
