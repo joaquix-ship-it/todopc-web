@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T11:27:14",
+ "generado": "2026-12-22T17:48:11",
  "origen": "Precios App",
  "productos": [
   {
@@ -342,6 +342,20 @@
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 14",
+   "det": "128 GB · Blanco Estelar · batería 100 % · Batería reemplazada orig",
+   "precio": 809000,
+   "tag": "usado",
+   "foto": null,
+   "ingreso": "2026-12-22 20:48:07",
+   "estado": "ingresando",
+   "llega": "2026-12-23",
+   "orden": 809000
+  },
+  {
+   "id": "iphone-14-128-gb-usado-5",
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 14",
    "det": "128 GB · Blanco Estelar · batería 100 % · Batería reemplazada por orig",
    "precio": 819000,
    "tag": "usado",
@@ -350,7 +364,7 @@
    "estado": "vendido"
   },
   {
-   "id": "iphone-14-128-gb-usado-5",
+   "id": "iphone-14-128-gb-usado-6",
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 14",
@@ -362,7 +376,7 @@
    "estado": "vendido"
   },
   {
-   "id": "iphone-14-128-gb-usado-6",
+   "id": "iphone-14-128-gb-usado-7",
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 14",
@@ -379,13 +393,24 @@
    "sub": "Usados",
    "nombre": "iPhone 13 Pro",
    "det": "256 GB · Plata · batería 100 % · Batería reemplazada orig",
-   "precio": 949000,
+   "precio": 939000,
    "tag": "usado",
    "foto": null,
    "ingreso": "2026-12-11 11:45:40"
   },
   {
    "id": "iphone-15-128-gb-usado",
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 15",
+   "det": "128 GB · Negro · batería 90 %",
+   "precio": 949000,
+   "tag": "usado",
+   "foto": null,
+   "ingreso": "2026-12-22 20:42:20"
+  },
+  {
+   "id": "iphone-15-128-gb-usado-2",
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 15",
@@ -397,7 +422,7 @@
    "estado": "vendido"
   },
   {
-   "id": "iphone-15-128-gb-usado-2",
+   "id": "iphone-15-128-gb-usado-3",
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 15",
@@ -526,6 +551,17 @@
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 17",
+   "det": "256 GB · Lavanda · batería 92 %",
+   "precio": 1549000,
+   "tag": "usado",
+   "foto": null,
+   "ingreso": "2026-12-22 20:45:30"
+  },
+  {
+   "id": "iphone-17-256-gb-usado-2",
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 17",
    "det": "256 GB · Salvia · batería 99 %",
    "precio": 1599000,
    "tag": "usado",
@@ -593,6 +629,17 @@
   },
   {
    "id": "iphone-17-pro-max-256-gb-usado",
+   "rubro": "celulares",
+   "sub": "Usados",
+   "nombre": "iPhone 17 Pro Max",
+   "det": "256 GB · Azul Profundo · batería 98 %",
+   "precio": 2179000,
+   "tag": "usado",
+   "foto": null,
+   "ingreso": "2026-12-22 20:46:25"
+  },
+  {
+   "id": "iphone-17-pro-max-256-gb-usado-2",
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 17 Pro Max",
