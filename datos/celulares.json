@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T11:25:45",
+ "generado": "2026-12-22T11:27:14",
  "origen": "Precios App",
  "productos": [
   {
@@ -393,7 +393,8 @@
    "precio": 949000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-11-27 21:19:56"
+   "ingreso": "2026-11-27 21:19:56",
+   "estado": "vendido"
   },
   {
    "id": "iphone-15-128-gb-usado-2",
