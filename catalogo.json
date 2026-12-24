@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-22",
+ "fecha": "2026-12-24",
  "productos": [
   {
    "rubro": "celulares",
@@ -539,7 +539,7 @@
    "tag": "usado",
    "foto": "fotos/cel-iphone-13-128-gb-usado.jpg",
    "id": "iphone-13-128-gb-usado",
-   "nuevo": true,
+   "nuevo": false,
    "alta": "2026-12-03",
    "specs": {
     "pantalla": "6,1\"",
@@ -682,7 +682,7 @@
    "tag": "usado",
    "foto": "fotos/cel-iphone-14-128-gb-usado-2.jpg",
    "id": "iphone-14-128-gb-usado-2",
-   "nuevo": true,
+   "nuevo": false,
    "alta": "2026-12-11",
    "specs": {
     "pantalla": "6,1\"",
@@ -1226,7 +1226,7 @@
    "tag": "usado",
    "foto": "fotos/cel-iphone-16-pro-256-gb-usado.jpg",
    "id": "iphone-16-pro-256-gb-usado",
-   "nuevo": true,
+   "nuevo": false,
    "alta": "2026-12-10",
    "specs": {
     "pantalla": "6,3\"",
@@ -1941,6 +1941,19 @@
    "nuevo": false,
    "tp": "TP00041",
    "alta": "2026-11-01"
+  },
+  {
+   "rubro": "comercio",
+   "sub": "Lectores de código",
+   "nombre": "Lector de código de barras y QR Netmak",
+   "det": "USB · Lee códigos en pantalla de celular",
+   "precio": 89000,
+   "tag": null,
+   "foto": "fotos/a-ade0f26f6f781e48f7c9000f3c580c6f.jpg",
+   "id": "lector-de-codigo-de-barras-y-qr-netmak",
+   "nuevo": false,
+   "tp": "TP00042",
+   "alta": "2026-12-24"
   },
   {
    "rubro": "comercio",
