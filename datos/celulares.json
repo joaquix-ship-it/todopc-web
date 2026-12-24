@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T17:48:43",
+ "generado": "2026-12-24T18:04:35",
  "origen": "Precios App",
  "productos": [
   {
@@ -34,18 +34,6 @@
    "tag": null,
    "foto": null,
    "ingreso": "2026-06-26 14:10:26"
-  },
-  {
-   "id": "iphone-17-pro-256-gb",
-   "rubro": "celulares",
-   "sub": "iPhone",
-   "nombre": "iPhone 17 Pro",
-   "det": "256 GB · Nuevo sellado",
-   "precio": 2259000,
-   "tag": null,
-   "foto": null,
-   "ingreso": "2026-06-26 14:10:26",
-   "estado": "vendido"
   },
   {
    "id": "iphone-18-pro-256-gb",
@@ -254,7 +242,8 @@
    "precio": 699000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-12-09 12:53:04"
+   "ingreso": "2026-12-09 12:53:04",
+   "estado": "vendido"
   },
   {
    "id": "iphone-13-128-gb-usado-2",
@@ -301,7 +290,8 @@
    "precio": 769000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-12-19 00:45:50"
+   "ingreso": "2026-12-19 00:45:50",
+   "estado": "vendido"
   },
   {
    "id": "iphone-14-128-gb-usado-2",
@@ -385,7 +375,8 @@
    "precio": 939000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-12-11 11:45:40"
+   "ingreso": "2026-12-11 11:45:40",
+   "estado": "vendido"
   },
   {
    "id": "iphone-15-128-gb-usado",
@@ -464,8 +455,7 @@
    "precio": 1179000,
    "tag": "usado",
    "foto": null,
-   "ingreso": "2026-09-15 12:28:51",
-   "estado": "vendido"
+   "ingreso": "2026-09-15 12:28:51"
   },
   {
    "id": "iphone-16-128-gb-usado-4",
@@ -477,18 +467,6 @@
    "tag": "usado",
    "foto": null,
    "ingreso": "2026-09-15 12:26:48"
-  },
-  {
-   "id": "iphone-16-128-gb-usado-5",
-   "rubro": "celulares",
-   "sub": "Usados",
-   "nombre": "iPhone 16",
-   "det": "128 GB · Negro · batería 100 % · 5 meses de uso - aun garantia oficial",
-   "precio": 1249000,
-   "tag": "usado",
-   "foto": null,
-   "ingreso": "2026-11-23 20:05:20",
-   "estado": "vendido"
   },
   {
    "id": "iphone-16-pro-128-gb-usado",
@@ -574,47 +552,11 @@
    "rubro": "celulares",
    "sub": "Usados",
    "nombre": "iPhone 17 Pro",
-   "det": "256 GB · Plata · batería 92 %",
-   "precio": 1899000,
-   "tag": "usado",
-   "foto": null,
-   "ingreso": "2026-11-27 21:28:26",
-   "estado": "vendido"
-  },
-  {
-   "id": "iphone-17-pro-256-gb-usado-2",
-   "rubro": "celulares",
-   "sub": "Usados",
-   "nombre": "iPhone 17 Pro",
    "det": "256 GB · Azul Profundo · batería 90 %",
    "precio": 1899000,
    "tag": "usado",
    "foto": null,
    "ingreso": "2026-12-19 00:49:11"
-  },
-  {
-   "id": "iphone-17-pro-256-gb-usado-3",
-   "rubro": "celulares",
-   "sub": "Usados",
-   "nombre": "iPhone 17 Pro",
-   "det": "256 GB · Plata · batería 96 %",
-   "precio": 1949000,
-   "tag": "usado",
-   "foto": null,
-   "ingreso": "2026-12-11 11:55:23",
-   "estado": "vendido"
-  },
-  {
-   "id": "iphone-17-pro-256-gb-usado-4",
-   "rubro": "celulares",
-   "sub": "Usados",
-   "nombre": "iPhone 17 Pro",
-   "det": "256 GB · Plata · batería 100 % · 3 meses de uso",
-   "precio": 1999000,
-   "tag": "usado",
-   "foto": null,
-   "ingreso": "2026-12-11 11:52:15",
-   "estado": "vendido"
   },
   {
    "id": "iphone-17-pro-max-256-gb-usado",
