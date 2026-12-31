@@ -710,7 +710,7 @@ function coincide(p, q, campo = '_w') {
   const toks = norm(q).split(/\s+/).filter(Boolean);
   return toks.every(t => {
     const alts = [t, ...(SIN[t] ? SIN[t].split(' ') : [])];
-    return alts.some(a => p[campo].some(w => w.startsWith(a) || (a.length >= 4 && dist(a, w.slice(0, a.length)) <= 1)));
+    return alts.some(a => p[campo].some(w => w.startsWith(a) || (a.length >= 3 && /\d/.test(a) && w.includes(a)) || (a.length >= 4 && dist(a, w.slice(0, a.length)) <= 1)));
   });
 }
 
